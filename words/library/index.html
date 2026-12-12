@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="hu">
+<head><meta name="robots" content="noindex,nofollow"><script src="/demo/shim.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AngolOn Words · Library</title>
+<meta name="theme-color" content="#F6EFDF">
+<link rel="stylesheet" href="library.css">
+</head>
+<body>
+<main id="main" class="wl">
+  <header class="wl-head">
+    <a class="wl-back" href="../" id="back">←</a>
+    <h1 id="title">Szókincstár</h1>
+    <button type="button" id="lang" class="wl-lang" aria-label="Language / Nyelv">EN</button>
+  </header>
+  <p id="lead" class="wl-lead"></p>
+  <div class="wl-tools">
+    <input type="search" id="q" autocomplete="off" autocapitalize="none" spellcheck="false">
+    <div class="wl-chips" id="kinds" role="group"></div>
+    <div class="wl-chips" id="levels" role="group"></div>
+  </div>
+  <p id="count" class="wl-count" role="status" aria-live="polite"></p>
+  <ul id="list" class="wl-list"></ul>
+  <button type="button" id="more" class="wl-more" hidden></button>
+  <p id="note" class="wl-note" role="status"></p>
+</main>
+<script src="library.js"></script>
+<script src="/demo/ribbon.js"></script></body>
+</html>

@@ -1,0 +1,20 @@
+:root{--ink:#1f2f2a;--paper:#fffbf2;--bg:#F6EFDF;--line:#d9cfb8;--accent:#2f6f57;--muted:#6b6a5e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wl{max-width:760px;margin:0 auto;padding:12px 14px 40px}
+.wl-head{display:flex;align-items:center;gap:10px}.wl-head h1{flex:1;margin:0;font-size:1.5rem}
+.wl-back,.wl-lang{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);text-decoration:none;font-weight:600;cursor:pointer;font-size:1rem}
+.wl-lead{color:var(--muted);margin:6px 0 12px}
+#q{width:100%;min-height:48px;padding:10px 14px;font-size:1.05rem;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink)}
+.wl-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.wl-chip{min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font-size:.95rem;cursor:pointer}
+.wl-chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.wl-count{color:var(--muted);margin:12px 0 6px;font-size:.92rem}
+.wl-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.wl-item{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:start;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.wl-item h2{margin:0;font-size:1.15rem}.wl-item .meta{color:var(--muted);font-size:.85rem;font-weight:400;margin-left:6px}
+.wl-item p{margin:2px 0 0;grid-column:1}.wl-item .hu{color:var(--accent);font-weight:600}
+.wl-play{grid-column:2;grid-row:1 / span 2;min-width:48px;min-height:48px;border-radius:50%;border:1px solid var(--accent);background:#fff;color:var(--accent);font-size:1.1rem;cursor:pointer}
+.wl-play[aria-pressed=true]{background:var(--accent);color:#fff}
+.wl-more{display:block;margin:16px auto 0;min-height:48px;padding:8px 22px;border:1px solid var(--accent);border-radius:12px;background:var(--paper);color:var(--accent);font-size:1rem;cursor:pointer}
+.wl-note{color:var(--muted);font-size:.9rem;min-height:1.4em}
+@media (min-width:600px){.wl{padding-top:24px}}

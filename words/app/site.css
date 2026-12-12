@@ -1,0 +1,83 @@
+/* Angolon Words: site identity + responsive layout. Loaded AFTER styles.css, so the app's own markup and logic (app.js) are untouched.
+   Mobile keeps the original single-column experience; from 760px the app uses the available width. Palette and type match the AngolOn site. */
+:root{--cream:#FBF4E2;--paper:#FFFDF7;--ink:#0B3F4C;--muted:#6B5A3E;--teal:#0E5A6A;--teal-dark:#0B3F4C;--teal-soft:#DDE8D6;--gold:#C28F3B;--line:#E3CFA0;--danger:#B0262A;--shadow:0 10px 24px rgba(90,58,30,.12);--serif:"Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif}
+html{background:#F4E8CF}
+body{background:linear-gradient(#F4E8CF,#FBF4E2 360px,#F4E8CF);color:var(--ink)}
+.skip-link{z-index:200}
+h1,h2,h3,.prompt{font-family:var(--serif);color:var(--ink)}
+
+
+/* shell + banner (the existing banner artwork, cropped to its landscape part: no replacement art) */
+.app-shell{width:min(100%,620px);min-height:60vh;background:linear-gradient(#FFF6DD,#FFFAF0 44%,#F7E9C8);box-shadow:none}
+.hero{height:auto;background:#d9c9a0;border-bottom:3px solid #C28F3B}
+.hero img{width:100%;height:auto;aspect-ratio:1024/400;object-fit:cover;object-position:50% 6.7%;transform:none}   /* original tall image: show its artwork part */
+.hero:after{display:none}
+.tagline{display:none}                  /* the slogan is already part of the banner */
+.app-shell{display:flex;flex-direction:column}
+.content{flex:1;padding:18px 18px 34px;min-height:480px}
+#view:focus,#view:focus-visible{outline:none}
+
+/* buttons, cards, inputs in the site's gold/teal language */
+.btn{background:linear-gradient(#137587,#0E5A6A);color:#FBF4E2;border:1px solid #0B3F4C;box-shadow:0 4px 10px rgba(14,90,106,.2)}
+.btn.secondary,.btn.ghost{background:#FBF4E2;color:#0B3F4C;border:1px solid #D9B46C;box-shadow:none}
+.btn.danger{background:#FBF4E2;color:var(--danger);border:1px solid var(--danger)}
+.btn:focus-visible,.menu-card:focus-visible,.choice:focus-visible,.back:focus-visible{outline:3px solid #0E5A6A;outline-offset:2px}
+.back{border-color:#D9B46C;background:#FBF4E2;color:#0B3F4C;box-shadow:none}
+.card,.set-card,.practice-card{background:#FFFDF7;border:1px solid #E3CFA0;box-shadow:var(--shadow)}
+.menu-card{background:#FFFDF7;border:1px solid #E3CFA0;border-left:5px solid #8FA58A;box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s}
+.menu-card:hover{transform:translateY(-2px);box-shadow:0 14px 26px rgba(90,58,30,.16)}
+.menu-card.primary{background:linear-gradient(145deg,#137587,#0B3F4C);color:#FBF4E2;border:1px solid #0B3F4C;border-left:5px solid #C28F3B}
+.menu-card.primary h3,.menu-card.primary p{color:#FBF4E2}
+.menu-card h3{font-family:var(--serif);color:#0B3F4C}
+.menu-icon{background:#F4E5C3;color:#8A5F1F;border:2px solid #C28F3B}
+.primary .menu-icon{background:rgba(251,244,226,.16);color:#FBF4E2;border-color:#E3B35A}
+.segmented{background:#EEF3E9;border:1px solid #D9E3D2}.segmented button.active{background:#0E5A6A;color:#FBF4E2}
+.pill{background:#F4E5C3;color:#5A3A1E;border:1px solid #D9B46C}
+input,textarea,select{border-color:#D9B46C;background:#fff}
+input:focus,textarea:focus,select:focus{outline:3px solid rgba(14,90,106,.35);border-color:#0E5A6A}
+.choice{border-color:#D9B46C;background:#FFFEF8}.choice.correct{background:#E6F0DF;border-color:#5E8A4E}.choice.wrong{background:#F8E3DF;border-color:#B0262A}
+.progress{background:#E8DDBF}.progress i{background:linear-gradient(90deg,#0E5A6A,#C28F3B)}
+
+/* tablet and desktop: use the width */
+@media(min-width:760px){
+  .app-shell{width:min(100%,1180px);margin:0 auto;box-shadow:0 0 0 1px #E3CFA0,0 18px 50px rgba(90,58,30,.16);background:linear-gradient(#FFF6DD,#FFFAF0 30%,#F7E9C8)}
+  .content{padding:30px 40px 56px;min-height:560px}
+  .hero img{aspect-ratio:1180/380;object-position:50% 6.5%}
+  h1{font-size:2.3rem}
+  /* home: a hero action plus tiles */
+  #view:has(> .menu-card.primary){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-content:start}
+  #view:has(> .menu-card.primary) > .menu-card{margin:0;min-height:120px}
+  #view:has(> .menu-card.primary) > .menu-card.primary{grid-column:1/-1;min-height:132px;padding:24px 30px}
+  #view:has(> .menu-card.primary) > .menu-card.primary h3{font-size:1.7rem}
+  #view:has(> .menu-card.primary) .home-more{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:6px 0 0;padding-top:18px}
+  #view:has(> .menu-card.primary) .home-more .menu-card{margin:0}
+  /* sets and word lists */
+  #view:has(.set-card){display:block}
+  #view .set-card{margin:10px 0}
+  /* forms and practice stay readable, centred */
+  #view > .card,#view > .practice-card,#view > .stack,#view > form,#view > .lesson-step{max-width:860px;margin-left:auto;margin-right:auto}
+  .practice-card{padding:36px 40px}.prompt{font-size:2.8rem}
+  .choice{min-height:58px;font-size:1.05rem}
+  .details-grid{grid-template-columns:1fr 1fr;gap:12px}.details-grid .wide{grid-column:1/-1}
+  .actions>*{min-width:150px}
+}
+@media(min-width:1100px){
+  #view:has(> .menu-card.primary){grid-template-columns:repeat(4,minmax(0,1fr))}
+  #view:has(> .menu-card.primary) > .menu-card:not(.primary):not(.compact){grid-template-columns:1fr;grid-template-rows:auto 1fr auto;text-align:left;min-height:190px;padding:22px}
+  #view:has(> .menu-card.primary) > .menu-card:not(.primary) .chev{display:none}
+  #view:has(.set-card){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-content:start}
+  #view:has(.set-card) > :not(.set-card){grid-column:1/-1}
+  #view:has(.set-card) .set-card{margin:0;height:100%}
+}
+@media(max-width:520px){.content{padding:16px 14px 30px}}
+
+/* general-purpose sets */
+.profile-box{background:#FBF4E2;border:1px solid #E3CFA0;border-radius:16px;padding:14px;margin:12px 0}
+.profile-box select{width:100%;min-height:48px;border:1px solid #D9B46C;border-radius:12px;padding:10px 12px;background:#fff;font:inherit}
+.chips-row{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.pill.subject{background:#DDE8D6;border-color:#8FA58A;color:#2E4A33}
+.practice-image.big{max-height:320px;width:100%;object-fit:contain;border-radius:16px;background:#fff}
+textarea.field-en,textarea.field-hu{min-height:72px;resize:vertical}
+
+.menu-card h3{font-size:1.3rem}
+.app-note{margin:0;padding:12px 20px 22px;text-align:center;color:#6B5A3E;font-size:.82rem}
