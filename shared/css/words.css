@@ -1,0 +1,58 @@
+/* AngolOn Words landing (own file; versioned separately) */
+.wd-hero{background:linear-gradient(135deg,#FBF4E2,#F4E8CF 55%,#EBD9B0);border-bottom:1px solid #D9B46C;padding:28px 0 26px}
+.wd-hero .wrap{display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center}
+.wd-hero h1{font-family:"Iowan Old Style",Palatino,Georgia,serif;color:#0B3F4C;margin:.1em 0 .25em;font-size:clamp(2rem,5vw,3rem)}
+.wd-hero .lead{max-width:56ch;margin:0 0 14px}
+.wd-eyebrow{display:block;margin-top:10px;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#8A5F1F}
+.wd-cta{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(#E3B35A,#C28F3B);color:#2F1D09;border:1px solid #A9772A;border-radius:14px;padding:14px 26px;font-weight:800;font-size:1.1rem;text-decoration:none;box-shadow:0 6px 16px rgba(90,58,30,.22)}
+.wd-cta:hover{filter:brightness(1.05)}
+.wd-chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.wd-chips li{background:#FBF4E2;border:1px solid #D9B46C;border-radius:999px;padding:4px 12px;font-size:.85rem;color:#5A3A1E}
+.wd-glyph{width:132px;height:132px;border-radius:30px;display:grid;place-items:center;background:linear-gradient(145deg,#137587,#0B3F4C);border:3px solid #C28F3B;box-shadow:0 10px 26px rgba(11,63,76,.35);color:#F4E8CF;font:700 3.2rem/1 "Iowan Old Style",Palatino,Georgia,serif}
+.wd-glyph small{display:block;font:600 .8rem/1 system-ui,sans-serif;letter-spacing:.12em;color:#E3B35A;margin-top:6px;text-align:center}
+.wd-feat{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.wd-f{display:flex;flex-direction:column;gap:6px;background:#FBF4E2;border:1px solid #DFC48A;border-top:4px solid #0E5A6A;border-radius:16px;padding:16px;text-decoration:none;color:#5A3A1E;box-shadow:0 3px 10px rgba(90,58,30,.08);transition:transform .15s,box-shadow .15s}
+.wd-f:hover,.wd-f:focus-visible{transform:translateY(-2px);box-shadow:0 8px 18px rgba(90,58,30,.16)}
+.wd-f .ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#fff;border:2px solid #C28F3B;color:#0E5A6A;box-shadow:0 0 0 3px rgba(143,165,138,.35)}
+.wd-f .ic svg{width:24px;height:24px}
+.wd-f h3{margin:4px 0 0;font-family:"Iowan Old Style",Palatino,Georgia,serif;font-size:1.1rem;color:#0B3F4C}
+.wd-f p{margin:0;font-size:.95rem}
+.wd-f .more{margin-top:auto;padding-top:6px;font-weight:700;color:#8A5F1F;font-size:.88rem}
+.wd-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
+.wd-tools input[type=search]{flex:1 1 240px;min-width:0;padding:12px 14px;border:1px solid #D9B46C;border-radius:12px;background:#fff;font:inherit}
+.wd-pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.wd-pill{border:1px solid #8FA58A;background:#EEF3E9;color:#2E4A33;border-radius:999px;padding:6px 14px;font:inherit;font-weight:700;font-size:.86rem;cursor:pointer}
+.wd-pill[aria-pressed=true]{background:#0E5A6A;border-color:#0B3F4C;color:#FBF4E2}
+.wd-grp{margin:20px 0 6px}.wd-grp h3{display:flex;align-items:baseline;gap:10px;margin:0 0 10px;font-family:"Iowan Old Style",Palatino,Georgia,serif;color:#0B3F4C;font-size:1.25rem}
+.wd-grp h3 small{font:600 .82rem system-ui,sans-serif;color:#7a5a36}
+.wd-sets{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.wd-set{display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid #E3CFA0;border-left:4px solid #8FA58A;border-radius:14px;padding:14px;min-height:190px;box-shadow:0 2px 8px rgba(90,58,30,.07)}
+.wd-set .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.wd-set .id{background:#F4E5C3;border:1px solid #D9B46C;border-radius:999px;padding:1px 10px;font-size:.76rem;font-weight:700;color:#8A5F1F}
+.wd-set .n{background:#DDE8D6;border:1px solid #8FA58A;border-radius:999px;padding:1px 10px;font-size:.76rem;font-weight:700;color:#2E4A33}
+.wd-set h4{margin:0;font-family:"Iowan Old Style",Palatino,Georgia,serif;font-size:1.02rem;line-height:1.3;color:#0B3F4C}
+.wd-set p{margin:0;font-size:.88rem;color:#6b4e2e;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.wd-set .acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.wd-set .acts .btn{min-height:38px}
+.wd-set .acts .add{background:linear-gradient(#E3B35A,#C28F3B)!important;color:#2F1D09!important;border:1px solid #A9772A!important;font-weight:700}
+.wd-mig{margin:22px 0 0;background:#FBF4E2;border:1px dashed #D9B46C;border-radius:12px;padding:10px 14px;font-size:.9rem}
+.wd-mig summary{cursor:pointer;font-weight:700;color:#5A3A1E}
+.wd-tools2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px;align-items:start}
+@media(max-width:860px){.wd-feat{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.wd-hero .wrap{grid-template-columns:1fr}.wd-glyph{display:none}.wd-cta{width:100%;justify-content:center}.wd-feat{grid-template-columns:1fr 1fr;gap:10px}.wd-f{padding:12px}.wd-f p{font-size:.84rem}.wd-f h3{font-size:1rem}.wd-f .ic{width:40px;height:40px}.wd-tools2{grid-template-columns:1fr}.wd-sets{grid-template-columns:1fr}.wd-set{min-height:0}}
+
+/* banner hero (existing Words artwork, cropped to its landscape part) */
+.wd-banner{padding:18px 0 22px;background:linear-gradient(#FBF4E2,#F4E8CF)}
+.wd-banner .wrap{display:block}
+.wd-bannerimg{border-radius:22px;overflow:hidden;border:3px solid #FBF4E2;box-shadow:0 10px 28px rgba(90,58,30,.28);max-width:1000px;margin:0 auto}
+.wd-bannerimg img{display:block;width:100%;height:auto;aspect-ratio:1024/400;object-fit:cover;object-position:50% 6.7%}   /* shows the artwork part of the original tall image */
+.wd-intro{max-width:1000px;margin:16px auto 0;text-align:left}
+.wd-intro h1{margin:.1em 0 .2em;font-size:clamp(1.6rem,4vw,2.2rem)}
+.wd-intro .lead{max-width:62ch}
+@media(max-width:640px){.wd-banner{padding:12px 0 16px}.wd-bannerimg{border-radius:16px}}
+
+.wd-ideas{margin-top:22px;background:#FBF4E2;border:1px solid #DFC48A;border-left:5px solid #8FA58A;border-radius:16px;padding:16px 18px}
+.wd-ideas h3{margin:0 0 8px;font-family:"Iowan Old Style",Palatino,Georgia,serif;color:#0B3F4C}
+.wd-ideas ul{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 14px;padding:0;list-style:none}
+.wd-ideas li{background:#fff;border:1px solid #E3CFA0;border-radius:12px;padding:10px 12px;font-size:.92rem}
+@media(max-width:860px){.wd-ideas ul{grid-template-columns:1fr 1fr}}@media(max-width:560px){.wd-ideas ul{grid-template-columns:1fr}}

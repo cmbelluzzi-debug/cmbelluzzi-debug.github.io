@@ -1,0 +1,907 @@
+{
+ "schema": "angolon-titan-knowledge/1",
+ "generated": "2026-11-29",
+ "sources": [
+  "site content (site/*, learn/textbook/data/curriculum.json)",
+  "docs/PUBLIC_KNOWLEDGE_SUMMARY.md"
+ ],
+ "rules": {
+  "en": "Use only this knowledge. Do not invent prices, dates or availability. Camp dates and prices: to be confirmed. TITAN is a scripted guide, not a live AI.",
+  "hu": "Csak ezt a tudást használd. Ne találj ki árat, dátumot vagy elérhetőséget. Tábori időpontok és árak: megerősítésre várnak. A TITAN előre megírt vezető, nem élő MI."
+ },
+ "about": {
+  "en": "AngolOn is Chris Belluzzi's English school and learning website. Motto: \"Turn your English on. Learn through English.\"",
+  "hu": "Az AngolOn Chris Belluzzi angoliskolája és tanulási weboldala. Mottó: „Turn your English on. Learn through English.\""
+ },
+ "methodology": {
+  "name": "Habit over Duty",
+  "source": "The AngolOn METHOD v1.0 (4 Aug 2026)",
+  "en": "English becomes a small regular habit, not a duty. Minimum daily contact (even two minutes), try not to go more than two days without English, daily voice questions, English zones.",
+  "hu": "Az angol kis, rendszeres szokássá válik, nem kötelességgé. Minimális napi kapcsolat (akár két perc), ne teljen el kettőnél több nap angol nélkül, napi hangos kérdések, angol zónák."
+ },
+ "sections": [
+  {
+   "id": "home",
+   "name_en": "Home",
+   "name_hu": "Kezdőlap",
+   "path": "index.html",
+   "en": "Start here: motto \"Turn your English on. Learn through English.\" Test your level, pick your level in \"Where to go next?\", open lessons, save words, practice regularly.",
+   "hu": "Itt kezdd: „Turn your English on. Learn through English.\" Tesztelj szintet, válaszd ki a szintedet a „Hova tovább?\" részben, nyiss meg leckéket, mentsd a szavakat, gyakorolj rendszeresen."
+  },
+  {
+   "id": "lessons",
+   "name_en": "Lessons",
+   "name_hu": "Leckék",
+   "path": "learn/",
+   "en": "Lessons by theme: Engineering, Gaming, Storytelling, Business, AI, Travel, Everyday life. The Angolon Plus textbook is at learn/textbook/.",
+   "hu": "Leckék témák szerint: mérnöki, játék, történetmesélés, üzlet, MI, utazás, hétköznapi élet. Az Angolon Plus tankönyv a learn/textbook/ helyen van."
+  },
+  {
+   "id": "v54-nav",
+   "name_en": "Learning areas (V5.4 navigation)",
+   "name_hu": "Tanulási területek (V5.4 navigáció)",
+   "path": "learn/textbook/index.html",
+   "en": "Textbook = 33 lessons (#/). Learning Library = Language Lab, Sound Lab, Daily English Five, vocabulary collections (#/hub). Games & Activities = conversation games and the 150-activity Practice Library (#/games). Downloads = printables, posters, 3D models, audio, badges (#/downloads; the old #/library link still works). Lesson words = the textbook word list (#/words). AngolOn Words (words/) is the separate vocabulary app.",
+   "hu": "Tankönyv = 33 lecke (#/). Tanulási könyvtár = Nyelvi labor, Hanglabor, Napi angol ötös, szókincs-gyűjtemények (#/hub). Játékok és feladatok = beszélgetős játékok és a 150 feladatos Gyakorlótár (#/games). Letöltések = nyomtatható anyagok, poszterek, 3D modellek, hangok, jelvények (#/downloads; a régi #/library link is működik). Leckeszavak = a tankönyv szólistája (#/words). Az AngolOn Words (words/) a külön szótanuló app."
+  },
+  {
+   "id": "levels",
+   "name_en": "Where to go next? (levels)",
+   "name_hu": "Hova tovább? (szintek)",
+   "path": "levels/",
+   "en": "Tap your level: A1, A2, B1, B2, C1, C1+.",
+   "hu": "Koppints a szintedre: A1, A2, B1, B2, C1, C1+."
+  },
+  {
+   "id": "test",
+   "name_en": "Level test",
+   "name_hu": "Szintfelmérő",
+   "path": "test/ and level-test/",
+   "en": "Level Test V2 is recommended for beginners or anyone unsure (A1 to C2). The original level test suits more confident learners (B1 or higher feel most comfortable; anyone may try). Neither test has a minimum level.",
+   "hu": "A Level Test V2 kezdőknek vagy bizonytalanoknak ajánlott (A1–C2). Az eredeti szintfelmérő magabiztosabb tanulóknak való (B1 felett érzik jól magukat; bárki kipróbálhatja). Egyiknek sincs minimális szintje."
+  },
+  {
+   "id": "words",
+   "name_en": "AngolOn Words",
+   "name_hu": "AngolOn Words",
+   "path": "words/",
+   "en": "Save and practise words. Textbook vocabulary can be copied into Words (English = Hungarian).",
+   "hu": "Szavak mentése és gyakorlása. A tankönyv szavai átmásolhatók a Wordsbe (angol = magyar)."
+  },
+  {
+   "id": "parents",
+   "name_en": "For Parents",
+   "name_hu": "Szülőknek",
+   "path": "parents/ (also family/)",
+   "en": "Explains personalized learning; has an optional questionnaire about the child. Nothing is sent automatically.",
+   "hu": "Bemutatja a személyre szabott tanulást; opcionális kérdőív a gyerekről. Semmi nem megy el automatikusan."
+  },
+  {
+   "id": "services",
+   "name_en": "Services",
+   "name_hu": "Szolgáltatások",
+   "path": "services/",
+   "en": "Private lessons, group lessons, AngolOn Plus (optional personalized practice; public materials stay free), summer camps. Prices are shared personally.",
+   "hu": "Magánórák, csoportos órák, AngolOn Plus (opcionális személyre szabott gyakorlás; a nyilvános anyagok ingyenesek maradnak), nyári táborok. Az árakat személyesen közöljük."
+  },
+  {
+   "id": "methodology",
+   "name_en": "Our Methodology",
+   "name_hu": "Módszertanunk",
+   "path": "methodology/",
+   "en": "Habit over Duty (see methodology block). Facebook methodology video linked.",
+   "hu": "Habit over Duty (lásd a módszertan blokkot). A módszertani Facebook-videó linkelve van."
+  },
+  {
+   "id": "about",
+   "name_en": "About Me",
+   "name_hu": "Rólam",
+   "path": "about/",
+   "en": "Chris Belluzzi: English teacher from New York, in Hungary since 2014, founder of AngolOn and FlowPoint.",
+   "hu": "Chris Belluzzi: New York-i angoltanár, 2014 óta Magyarországon él, az AngolOn és a FlowPoint alapítója."
+  },
+  {
+   "id": "flowpoint",
+   "name_en": "FlowPoint",
+   "name_hu": "FlowPoint",
+   "path": "flowpoint/",
+   "en": "A separate nonprofit community in Törökbálint.",
+   "hu": "Különálló nonprofit közösség Törökbálinton."
+  },
+  {
+   "id": "prime-kids",
+   "name_en": "Prime Kids",
+   "name_hu": "Prime Kids",
+   "path": "prime-kids/",
+   "en": "Part of Prime School (Nati's school); Chris teaches English there in grades 1 to 8. AngolOn does not own or run the school.",
+   "hu": "A Prime School része (Nati iskolája); Chris itt tanít angolt 1–8. évfolyamon. Az AngolOn nem tulajdonosa vagy üzemeltetője az iskolának."
+  },
+  {
+   "id": "adventures",
+   "name_en": "Adventure Portal",
+   "name_hu": "Kalandportál",
+   "path": "adventures/",
+   "en": "Hosted adventure app (external link).",
+   "hu": "Külső kalandalkalmazás (külső link)."
+  },
+  {
+   "id": "create",
+   "name_en": "Stories & Create",
+   "name_hu": "Történetek és alkotás",
+   "path": "create/ (also make/, worlds/, novara-prime/, bobul/)",
+   "en": "Storytelling and creative projects.",
+   "hu": "Történetmesélés és alkotó projektek."
+  },
+  {
+   "id": "lab",
+   "name_en": "Games & Learning Materials",
+   "name_hu": "Játékok és tanulási anyagok",
+   "path": "lab/ and prototypes/, english-quest/, english-quest-v2/",
+   "en": "Games, prototypes and learning materials.",
+   "hu": "Játékok, prototípusok és tanulási anyagok."
+  },
+  {
+   "id": "camps",
+   "name_en": "Summer camps",
+   "name_hu": "Nyári táborok",
+   "path": "camps/",
+   "en": "Camp dates: to be confirmed.",
+   "hu": "Tábori időpontok: megerősítésre várnak."
+  },
+  {
+   "id": "media",
+   "name_en": "Media",
+   "name_hu": "Média",
+   "path": "media/",
+   "en": "Videos and media (e.g. The Seven, camp video).",
+   "hu": "Videók és média (pl. A Hetek, tábori videó)."
+  },
+  {
+   "id": "plus",
+   "name_en": "AngolOn Plus",
+   "name_hu": "AngolOn Plus",
+   "path": "plus/ and learn/textbook/",
+   "en": "Optional personalized practice; public materials stay free.",
+   "hu": "Opcionális személyre szabott gyakorlás; a nyilvános anyagok ingyenesek maradnak."
+  },
+  {
+   "id": "titan",
+   "name_en": "TITAN",
+   "name_hu": "TITAN",
+   "path": "titan/",
+   "en": "The website's scripted guide (not a live AI); speaks EN and HU.",
+   "hu": "A weboldal előre megírt vezetője (nem élő MI); angolul és magyarul beszél."
+  },
+  {
+   "id": "contact",
+   "name_en": "Contact",
+   "name_hu": "Kapcsolat",
+   "path": "contact/",
+   "en": "Contact and registration form on the Contact page.",
+   "hu": "Kapcsolat és jelentkezési űrlap a Kapcsolat oldalon."
+  }
+ ],
+ "services": {
+  "private_lessons": {
+   "en": "Private lessons.",
+   "hu": "Magánórák."
+  },
+  "group_lessons": {
+   "en": "Group lessons.",
+   "hu": "Csoportos órák."
+  },
+  "angolon_plus": {
+   "en": "Optional personalized practice; public materials stay free.",
+   "hu": "Opcionális személyre szabott gyakorlás; a nyilvános anyagok ingyenesek."
+  },
+  "summer_camps": {
+   "dates": {
+    "status": "to be confirmed",
+    "en": "To be confirmed.",
+    "hu": "Megerősítésre vár."
+   },
+   "en": "Summer camps.",
+   "hu": "Nyári táborok."
+  },
+  "prices": {
+   "status": "to be confirmed",
+   "en": "Prices are shared personally; do not quote any.",
+   "hu": "Az árakat személyesen közöljük; ne mondj egyet sem."
+  }
+ },
+ "level_recommendations": {
+  "A1": {
+   "en": "Absolute beginner. Start with Level Test V2, short lessons with the ▶ audio button, and the Hungarian help lines.",
+   "hu": "Teljesen kezdő. Kezdd a Level Test V2-vel, rövid leckékkel, a ▶ hanggombbal és a magyar segítő sorokkal.",
+   "suggested_lessons": [
+    "AP-A-01",
+    "AP-A-02",
+    "AP-C-02"
+   ]
+  },
+  "A2": {
+   "en": "Elementary. Practical, hands-on lessons with short instructions.",
+   "hu": "Alapfok. Gyakorlatias, kézzel fogható leckék rövid utasításokkal.",
+   "suggested_lessons": [
+    "AP-B-01",
+    "AP-C-01",
+    "AP-C-02",
+    "AP-C-03"
+   ]
+  },
+  "B1": {
+   "en": "Intermediate. Explain mechanisms and give instructions in English.",
+   "hu": "Középfok. Magyarázz el szerkezeteket, és adj utasításokat angolul.",
+   "suggested_lessons": [
+    "AP-A-02",
+    "AP-B-BL3",
+    "AP-C-01",
+    "AP-G-01"
+   ]
+  },
+  "B2": {
+   "en": "Upper-intermediate. Justify choices, give team and project language.",
+   "hu": "Felsőfok. Indokolj döntéseket, használd a csapat- és projektnyelvet.",
+   "suggested_lessons": [
+    "AP-B-BL4",
+    "AP-B-BL5",
+    "AP-E-02",
+    "AP-F-01"
+   ]
+  },
+  "C1": {
+   "en": "Advanced. Technical explanation, pitching and AI critique.",
+   "hu": "Haladó. Műszaki magyarázat, prezentáció és az MI kritikus használata.",
+   "suggested_lessons": [
+    "AP-B-BL6",
+    "AP-D-02",
+    "AP-F-01"
+   ]
+  },
+  "C1+": {
+   "en": "Very advanced. Teaching, presenting and storytelling with precision.",
+   "hu": "Nagyon haladó. Pontos tanítás, prezentálás és történetmesélés.",
+   "suggested_lessons": [
+    "AP-D-01",
+    "AP-E-01",
+    "AP-X-01"
+   ]
+  }
+ },
+ "level_recommendations_note": "Level lists are suggestions derived from each lesson's CEFR range in curriculum.json; teacher can override.",
+ "where_to_start_en": [
+  "Test your level",
+  "Open Where to go next? and tap your level",
+  "Lessons by theme",
+  "Save words in AngolOn Words",
+  "Practice regularly"
+ ],
+ "where_to_start_hu": [
+  "Tesztelj szintet",
+  "Nyisd meg a Hova tovább? részt, és koppints a szintedre",
+  "Leckék témák szerint",
+  "Mentsd a szavakat az AngolOn Wordsbe",
+  "Gyakorolj rendszeresen"
+ ],
+ "hungarian_support": {
+  "en": "Lessons are taught in English. With HU selected, short Hungarian help lines explain goals, instructions, quizzes and navigation. English content and answers are not translated.",
+  "hu": "A leckék angolul szólnak. HU kiválasztásakor rövid magyar segítő sorok magyarázzák a célokat, utasításokat, kvízeket és a navigációt. Az angol tartalom és a válaszok nincsenek lefordítva."
+ },
+ "pathways": [
+  {
+   "id": "A",
+   "title_en": "English and Communication",
+   "desc_en": "Vocabulary, listening, speaking, reading, writing — in every lesson."
+  },
+  {
+   "id": "B",
+   "title_en": "Engineering and 3D Printing",
+   "desc_en": "Measurement, CAD, mechanisms, Bambu Lab P1S mastery."
+  },
+  {
+   "id": "C",
+   "title_en": "Practical Life Skills",
+   "desc_en": "How things work, maintenance and safe repair."
+  },
+  {
+   "id": "D",
+   "title_en": "Digital Creation and AI",
+   "desc_en": "3D assets, game-to-print pipeline, responsible AI."
+  },
+  {
+   "id": "E",
+   "title_en": "Storytelling and Creative Design",
+   "desc_en": "The Seven, Novara, characters, narration."
+  },
+  {
+   "id": "F",
+   "title_en": "Entrepreneurship",
+   "desc_en": "Costs, prices, value, teamwork and pitching."
+  },
+  {
+   "id": "G",
+   "title_en": "Science and Mathematics",
+   "desc_en": "Ratios, forces, measurement and experiments."
+  }
+ ],
+ "lessons": [
+  {
+   "id": "AP-A-01",
+   "path": "learn/textbook/index.html#/lesson/AP-A-01",
+   "title_en": "Welcome to Angolon Plus",
+   "subtitle_en": "How this textbook works — and your learning map",
+   "title_hu": "Üdvözlünk az Angolon Plusban",
+   "subtitle_hu": "Hogyan működik ez a tankönyv, és a tanulási térképed",
+   "goal_hu": "Találd meg az angol szintedet, válassz tanulási útvonalat, és tűzz ki egy valódi célt, amit 4 hét múlva be tudsz mutatni.",
+   "pathways": [
+    "A"
+   ],
+   "cefr": "A1–B2",
+   "minutes": 30,
+   "age": "8–adult",
+   "teacher_note_hu": "Segíts a diáknak útvonalat választani a szintjéhez és az érdeklődéséhez. A célt együtt fogalmazzátok meg egyszerű angol mondatokkal.",
+   "safety_hu": "Ebben a leckében nincs veszélyes tevékenység. A későbbi leckékben a nyomtatóhoz és szerszámokhoz mindig kell felnőtt."
+  },
+  {
+   "id": "AP-C-01",
+   "path": "learn/textbook/index.html#/lesson/AP-C-01",
+   "title_en": "Bicycle Gears and Chains",
+   "subtitle_en": "Why some gears are easy and some are fast",
+   "title_hu": "Bicikli fogaskerekek és lánc",
+   "subtitle_hu": "Miért könnyű az egyik áttétel, és miért gyors a másik",
+   "goal_hu": "Magyarázd el, hogyan változtatja a fogaskerék mérete a sebességet és az erőkifejtést, számolj áttételi arányt, és végezz felügyelt lánc-ellenőrzést egy valódi biciklin.",
+   "pathways": [
+    "C",
+    "G",
+    "A",
+    "B"
+   ],
+   "cefr": "A2–B2",
+   "minutes": 45,
+   "age": "9–adult",
+   "teacher_note_hu": "Kérd, hogy a diák előbb jósolja meg az áttételi arányt, aztán számoljon a nyomtatott fogaskerekekkel.",
+   "safety_hu": "A láncellenőrzést csak felnőtt jelenlétében végezd, és tartsd távol az ujjaidat a lánctól és a fogaskerekektől."
+  },
+  {
+   "id": "AP-C-02",
+   "path": "learn/textbook/index.html#/lesson/AP-C-02",
+   "title_en": "Screws, Bolts and Nuts",
+   "subtitle_en": "Threads hold our world together",
+   "title_hu": "Csavarok, anyák és csavaranyák",
+   "subtitle_hu": "A menet tartja össze a világot",
+   "goal_hu": "Ismerd fel a gyakori rögzítőelemeket, válaszd ki a megfelelő szerszámot, és húzd meg vagy lazítsd ki őket helyesen (jobbra szoros, balra laza).",
+   "pathways": [
+    "C",
+    "B",
+    "A"
+   ],
+   "cefr": "A2–B1",
+   "minutes": 40,
+   "age": "8–adult",
+   "teacher_note_hu": "Hozz vegyes, valódi rögzítőelemeket szortírozáshoz. A nyomtatott csavar csak szemléltetés, teherhez nem használható.",
+   "safety_hu": "Előbb kérj engedélyt felnőttől. Ne húzd túl a csavart. A nyomtatott csavart soha ne használd teherhez, bútorhoz vagy biciklihez."
+  },
+  {
+   "id": "AP-G-01",
+   "path": "learn/textbook/index.html#/lesson/AP-G-01",
+   "title_en": "Levers: Lift More With Less",
+   "subtitle_en": "The fulcrum is the secret",
+   "title_hu": "Emelők: többet emelj kevesebb erővel",
+   "subtitle_hu": "A támaszpont a titok",
+   "goal_hu": "Hozz egyensúlyba egy emelőt az erő × távolság = teher × távolság szabály szerint, és találj emelőket a hétköznapi eszközökben.",
+   "pathways": [
+    "G",
+    "C",
+    "A"
+   ],
+   "cefr": "A2–B1",
+   "minutes": 40,
+   "age": "8–adult",
+   "teacher_note_hu": "Kérd, hogy a diák előbb számolja ki az egyensúlyt, aztán ellenőrizze a készlettel.",
+   "safety_hu": "Kis súlyokkal dolgozz, és tartsd távol az ujjaidat a mozgó rúdtól. A nyomtatáshoz felnőtt kell."
+  },
+  {
+   "id": "AP-B-01",
+   "path": "learn/textbook/index.html#/lesson/AP-B-01",
+   "title_en": "Measure Like an Engineer",
+   "subtitle_en": "Rulers, calipers and tolerances",
+   "title_hu": "Mérj úgy, mint egy mérnök",
+   "subtitle_hu": "Vonalzó, tolómérő és tűrés",
+   "goal_hu": "Mérj meg tárgyakat 0,1 mm pontossággal tolómérővel, jegyezd fel helyesen a méreteket, és értsd meg, miért fontos a tűrés a 3D nyomtatásnál.",
+   "pathways": [
+    "B",
+    "G",
+    "A"
+   ],
+   "cefr": "A2–B2",
+   "minutes": 45,
+   "age": "9–adult",
+   "teacher_note_hu": "Legyen kéznél tolómérő és néhány tárgy. Kérd, hogy a diák becsüljön, aztán mérjen, és hasonlítsák össze.",
+   "safety_hu": "A tolómérő éles lehet; óvatosan használd. A nyomtatott tárgyat csak felnőtt jelenlétében vedd le a nyomtatólapról (forró lehet)."
+  },
+  {
+   "id": "AP-C-03",
+   "path": "learn/textbook/index.html#/lesson/AP-C-03",
+   "title_en": "Hinges and Household Mechanisms",
+   "subtitle_en": "Doors, cupboards and how to fix a squeak",
+   "title_hu": "Zsanérok és háztartási szerkezetek",
+   "subtitle_hu": "Ajtók, szekrények és a nyikorgás megszüntetése",
+   "goal_hu": "Nevezd meg a zsanér részeit, magyarázd el, hogyan forog, és biztonságosan javíts meg egy nyikorgó vagy laza szekrényajtót.",
+   "pathways": [
+    "C",
+    "A"
+   ],
+   "cefr": "A2–B1",
+   "minutes": 35,
+   "age": "9–adult",
+   "teacher_note_hu": "Hozz egy valódi zsanért vagy ajtót a bemutatáshoz; a javítást felnőtt végezze.",
+   "safety_hu": "Kérj felnőttet. Tartsd távol az ujjaidat a zsanér résétől, mert becsípődhet."
+  },
+  {
+   "id": "AP-D-01",
+   "path": "learn/textbook/index.html#/lesson/AP-D-01",
+   "title_en": "One Character, Many Uses",
+   "subtitle_en": "Game-ready, printable, rigged — what is the difference?",
+   "title_hu": "Egy karakter, sok felhasználás",
+   "subtitle_hu": "Játékra kész, nyomtatható, csontvázas: mi a különbség?",
+   "goal_hu": "Magyarázd el a különbséget a játékra kész, nyomtatható, textúrázott, csontvázas és paraméteres 3D modellek között, és kövesd végig, hogyan lett egy TITAN Awakens karakterből nyomtatható miniatűr.",
+   "pathways": [
+    "D",
+    "B",
+    "E"
+   ],
+   "cefr": "A2–B2",
+   "minutes": 45,
+   "age": "10–adult",
+   "teacher_note_hu": "Mutasd meg ugyanazt a karaktert játékfájlként és nyomtatott miniatűrként.",
+   "safety_hu": "A miniatűr nyomtatását csak felnőtt felügyeletével indítsd el, a támaszokat óvatosan távolítsd el."
+  },
+  {
+   "id": "AP-E-01",
+   "path": "learn/textbook/index.html#/lesson/AP-E-01",
+   "title_en": "Bobül Character Design Studio",
+   "subtitle_en": "From story to drawing to miniature",
+   "title_hu": "Bobül karaktertervező stúdió",
+   "subtitle_hu": "A történettől a rajzon át a miniatűrig",
+   "goal_hu": "Készíts karakterkártyát egy új Bobül polgárról Novarában: külső, képesség, hang és történet. Tervezd meg rajzként, hangos mondatként és nyomtatható miniatűrként.",
+   "pathways": [
+    "E",
+    "A",
+    "B",
+    "D"
+   ],
+   "cefr": "A1–B2",
+   "minutes": 60,
+   "age": "8–adult",
+   "teacher_note_hu": "Hagyd, hogy a diák szabadon alkosson, de a karakter történetét angolul mondassa el. Dicsérd a részleteket.",
+   "safety_hu": "A bábu nyomtatását csak felnőtt felügyeletével indítsd el."
+  },
+  {
+   "id": "AP-E-02",
+   "path": "learn/textbook/index.html#/lesson/AP-E-02",
+   "title_en": "The Future Seven: Different Skills, One Team",
+   "subtitle_en": "Teamwork the Bobül way",
+   "title_hu": "A jövő hét: különböző képességek, egy csapat",
+   "subtitle_hu": "Csapatmunka bobülosan",
+   "goal_hu": "Alakíts hét szerepből álló projektcsapatot különböző képességekkel, állapodjatok meg a tervben angolul, és osszátok el igazságosan a munkát.",
+   "pathways": [
+    "E",
+    "F",
+    "A"
+   ],
+   "cefr": "A2–B2",
+   "minutes": 45,
+   "age": "9–adult",
+   "teacher_note_hu": "Figyeld, hogy mindenki szóhoz jusson. A csapat az angol megegyezésre törekedjen, ne a gyors válaszra.",
+   "safety_hu": "A bábuk nyomtatását csak felnőtt felügyeletével indítsd el."
+  },
+  {
+   "id": "AP-D-02",
+   "path": "learn/textbook/index.html#/lesson/AP-D-02",
+   "title_en": "Smart and Safe With AI",
+   "subtitle_en": "Ask, check, credit",
+   "title_hu": "Okosan és biztonságosan az MI-vel",
+   "subtitle_hu": "Kérdezz, ellenőrizz, hivatkozz",
+   "goal_hu": "Használj MI-asszisztenst felelősen: fogalmazz világos kérést, ellenőrizd a választ megbízható forrással, védd a személyes adatokat, és mondd el, ha az MI segített.",
+   "pathways": [
+    "D",
+    "A"
+   ],
+   "cefr": "A2–B2",
+   "minutes": 40,
+   "age": "10–adult",
+   "teacher_note_hu": "Beszéljétek meg a diákok valós MI-tapasztalatait. Hangsúlyozd: ellenőrzés és adatvédelem.",
+   "safety_hu": "Ne add meg az MI-nek a személyes adataidat, a címedet vagy mások adatait. Kérdezz meg egy felnőttet, ha bizonytalan vagy."
+  },
+  {
+   "id": "AP-F-01",
+   "path": "learn/textbook/index.html#/lesson/AP-F-01",
+   "title_en": "Price It Right",
+   "subtitle_en": "What does a 3D-printed product really cost?",
+   "title_hu": "Árazd be jól",
+   "subtitle_hu": "Mennyibe kerül valójában egy 3D nyomtatott termék?",
+   "goal_hu": "Számold ki egy nyomtatott termék anyag-, energia- és időköltségét, állapíts meg tisztességes árat, és mutasd be az értékét angolul.",
+   "pathways": [
+    "F",
+    "G",
+    "B",
+    "A"
+   ],
+   "cefr": "A2–B2",
+   "minutes": 50,
+   "age": "11–adult",
+   "teacher_note_hu": "Segíts a diákoknak reális, tisztességes árat találni. A pénzügyi számítás gyakorlat, nem valódi eladás.",
+   "safety_hu": "A nyomtatást csak felnőtt felügyeletével indítsd. Valódi pénzt vagy eladást csak felnőttel egyeztess."
+  },
+  {
+   "id": "AP-A-02",
+   "path": "learn/textbook/index.html#/lesson/AP-A-02",
+   "title_en": "Explain How It Works",
+   "subtitle_en": "The language of instructions and presentations",
+   "title_hu": "Magyarázd el, hogyan működik",
+   "subtitle_hu": "Az utasítások és bemutatók nyelve",
+   "goal_hu": "Adj világos szóbeli utasításokat, és mondj egy perces magyarázatot egy szerkezetről sorrendet jelző szavakkal és a jelen idejű szenvedő szerkezettel.",
+   "pathways": [
+    "A"
+   ],
+   "cefr": "A2–B2",
+   "minutes": 40,
+   "age": "9–adult",
+   "teacher_note_hu": "Hagyd, hogy a diákok egymásnak adjanak utasításokat. Javítsd a sorrendet, ne a nyelvtant; a sorrendjelzők a fontosak.",
+   "safety_hu": "Ebben a leckében nincs veszélyes tevékenység. Ha valódi eszközről beszélsz, felnőtt jelenlétében mutasd meg."
+  },
+  {
+   "id": "AP-B-BL1",
+   "path": "learn/textbook/index.html#/lesson/AP-B-BL1",
+   "title_en": "3D Printer Safety and Supervised Operation",
+   "subtitle_en": "Bambu Lab Level 1 — Safety Certified",
+   "title_hu": "3D nyomtató biztonság és felügyelt használat",
+   "subtitle_hu": "Bambu Lab 1. szint, biztonsági tanúsítvány",
+   "goal_hu": "Magyarázd el a 3D nyomtató fő veszélyeit és az osztálytermi szabályokat, és teljesítsd a biztonsági ellenőrzést a tanúsítványhoz.",
+   "pathways": [
+    "B"
+   ],
+   "cefr": "A2–B2",
+   "minutes": 45,
+   "age": "8–adult (operation: adults only)",
+   "teacher_note_hu": "Ez a lecke a tanúsítvány előfeltétele. Ellenőrizd szóban a szabályokat, és a diák csak ezután dolgozhat nyomtatóval.",
+   "safety_hu": "Nyomtatóval csak felnőtt felügyeletével dolgozz. A fúvóka és a fűtött lap forró; ne nyúlj hozzájuk nyomtatás közben."
+  },
+  {
+   "id": "AP-B-BL2",
+   "path": "learn/textbook/index.html#/lesson/AP-B-BL2",
+   "title_en": "Meet the P1S: Parts and What They Do",
+   "subtitle_en": "Bambu Lab Level 1",
+   "title_hu": "Ismerd meg a P1S-t: részek és feladatuk",
+   "subtitle_hu": "Bambu Lab 1. szint",
+   "goal_hu": "Nevezd meg a P1S és az AMS fő részeit, és magyarázd el angolul, mi az egyes részek feladata.",
+   "pathways": [
+    "B",
+    "A"
+   ],
+   "cefr": "A2–B2",
+   "minutes": 40,
+   "age": "9–adult",
+   "teacher_note_hu": "Ha lehet, mutasd meg a valódi P1S-t; a diák mutasson rá a részekre, és mondja a nevüket angolul.",
+   "safety_hu": "A fúvóka és a fűtött lap forró. Csak felnőtt jelenlétében érj a nyomtatóhoz."
+  },
+  {
+   "id": "AP-B-BL3",
+   "path": "learn/textbook/index.html#/lesson/AP-B-BL3",
+   "title_en": "From Idea to Print: CAD, STL, 3MF and Bambu Studio",
+   "subtitle_en": "Bambu Lab Level 2",
+   "title_hu": "Az ötlettől a nyomtatásig: CAD, STL, 3MF és Bambu Studio",
+   "subtitle_hu": "Bambu Lab 2. szint",
+   "goal_hu": "Tervezz egy egyszerű tárgyat CAD programban, exportáld, nyisd meg a Bambu Studióban, és készíts nyomtatható fájlt.",
+   "pathways": [
+    "B",
+    "D"
+   ],
+   "cefr": "A2–B2",
+   "minutes": 60,
+   "age": "10–adult",
+   "teacher_note_hu": "Segíts a diákoknak a névtábla méretezésében. Ellenőrizd az exportot, mielőtt a nyomtatás elindul.",
+   "safety_hu": "A nyomtatást csak felnőtt felügyeletével indítsd el, és a kész tárgyat csak a lap lehűlése után vedd le."
+  },
+  {
+   "id": "AP-B-BL4",
+   "path": "learn/textbook/index.html#/lesson/AP-B-BL4",
+   "title_en": "Slicing Choices: Layers, Infill, Walls, Supports, Orientation",
+   "subtitle_en": "Bambu Lab Level 2",
+   "title_hu": "Szeletelési döntések: rétegek, kitöltés, falak, támaszok, tájolás",
+   "subtitle_hu": "Bambu Lab 2. szint",
+   "goal_hu": "Válaszd ki egy tárgyhoz a rétegmagasságot, a kitöltést, a falakat, a támaszokat és a tájolást, és jósold meg, hogyan változtatja meg ez az időt, az erősséget és a minőséget.",
+   "pathways": [
+    "B",
+    "G"
+   ],
+   "cefr": "A2–B2",
+   "minutes": 60,
+   "age": "10–adult",
+   "teacher_note_hu": "Kérd, hogy a diák előbb jósoljon, aztán próbálja ki a szimulátort. Beszéljétek meg a kompromisszumokat.",
+   "safety_hu": "A szeletelés számítógépes munka, de a nyomtatást csak felnőtt jelenlétében indítsd."
+  },
+  {
+   "id": "AP-B-BL5",
+   "path": "learn/textbook/index.html#/lesson/AP-B-BL5",
+   "title_en": "Filament, AMS Colour and Estimating Time and Material",
+   "subtitle_en": "Bambu Lab Level 3",
+   "title_hu": "Filament, AMS színek, idő és anyag becslése",
+   "subtitle_hu": "Bambu Lab 3. szint",
+   "goal_hu": "Válassz megfelelő filamentet, tervezz meg egy többszínű AMS nyomtatást, és becsüld meg a nyomtatási időt, a grammot és a költséget nyomtatás előtt.",
+   "pathways": [
+    "B",
+    "F",
+    "G"
+   ],
+   "cefr": "B1–B2",
+   "minutes": 50,
+   "age": "11–adult",
+   "teacher_note_hu": "Mutass két filamentmintát, és kérd, hogy a diák megindokolja, melyiket választaná és miért.",
+   "safety_hu": "A nyomtatás során a fúvóka forró; a filamentet és a nyomtatót csak felnőttel kezeld."
+  },
+  {
+   "id": "AP-B-BL6",
+   "path": "learn/textbook/index.html#/lesson/AP-B-BL6",
+   "title_en": "Troubleshooting, Maintenance and Quality Control",
+   "subtitle_en": "Bambu Lab Level 3–4",
+   "title_hu": "Hibaelhárítás, karbantartás és minőségellenőrzés",
+   "subtitle_hu": "Bambu Lab 3-4. szint",
+   "goal_hu": "Fotó alapján állapítsd meg a gyakori nyomtatási hibákat, válaszd ki a jó megoldást, és értsd meg a hivatalos karbantartási ütemtervet.",
+   "pathways": [
+    "B",
+    "C",
+    "A"
+   ],
+   "cefr": "B1–B2",
+   "minutes": 60,
+   "age": "12–adult (maintenance: adults)",
+   "teacher_note_hu": "Hozz kinyomtatott hibás példákat. A diákok diagnosztizálják, de a javítást felnőtt végzi.",
+   "safety_hu": "A karbantartás előtt mindig kapcsold ki és húzd ki a nyomtatót. A karbantartást csak felnőtt végezheti, a gyerek csak nézi."
+  },
+  {
+   "id": "AP-X-01",
+   "path": "learn/textbook/index.html#/lesson/AP-X-01",
+   "title_en": "Christmas Maker Workshop",
+   "subtitle_en": "Make meaningful gifts — 4 sessions",
+   "title_hu": "Karácsonyi alkotóműhely",
+   "subtitle_hu": "Készíts tartalmas ajándékokat, 4 alkalom",
+   "goal_hu": "Tervezz, nyomtass és adj át egy személyre szabott ajándékot, közben gyakorold a mérést, a CAD-et, az angolt és a csapatmunkát, szerény nyomtatási idővel és filamenttel.",
+   "pathways": [
+    "B",
+    "E",
+    "F",
+    "A"
+   ],
+   "cefr": "A1–B2",
+   "minutes": 240,
+   "age": "7–adult",
+   "teacher_note_hu": "Tervezz szerény nyomtatási időt és filamentet. Az angol használata minden alkalmon fontos.",
+   "safety_hu": "A nyomtatást csak felnőtt felügyeletével indítsd; a forró részekhez ne nyúlj."
+  },
+  {
+   "id": "B-AI-01",
+   "path": "learn/textbook/index.html#/lesson/B-AI-01",
+   "title_en": "Prompts and Checking: Using AI Wisely",
+   "subtitle_en": "Ask clearly, check facts, create with care",
+   "goal_en": "Write a clear prompt in English, check an AI answer against a trusted source, and explain when not to trust AI.",
+   "goal_hu": "Cél: tudatos MI-használat. Kérdezz pontosan, ellenőrizz forrásból, ne adj meg személyes adatot.",
+   "pathways": [
+    "D",
+    "A"
+   ],
+   "cefr": "A2–C1+",
+   "minutes": 45,
+   "status": "DRAFT – new Expansion Pack lesson, teacher review pending; interactive demo unfinished"
+  },
+  {
+   "id": "B-AI-02",
+   "path": "learn/textbook/index.html#/lesson/B-AI-02",
+   "title_en": "Make It, Credit It: Digital Creation",
+   "subtitle_en": "Create a poster with clear prompts and honest credits",
+   "goal_en": "Write a clear image or layout prompt, make a simple digital poster, and add an honest credit line about what is yours and what is generated or copied.",
+   "goal_hu": "Cél: digitális (vagy papír) plakát készítése tiszta utasítással és őszinte forrásmegjelöléssel.",
+   "pathways": [
+    "D",
+    "A"
+   ],
+   "cefr": "A2–C1+",
+   "minutes": 45,
+   "status": "DRAFT – new Expansion Pack lesson, teacher review pending; interactive demo unfinished"
+  },
+  {
+   "id": "B-COMM-01",
+   "path": "learn/textbook/index.html#/lesson/B-COMM-01",
+   "title_en": "Ordering, Asking and Helping",
+   "subtitle_en": "Real-life English conversations",
+   "goal_en": "Use polite questions and answers to order, ask for help and solve a problem in English.",
+   "goal_hu": "Cél: udvarias, valós helyzetű párbeszédek angolul.",
+   "pathways": [
+    "A"
+   ],
+   "cefr": "A1–C1+",
+   "minutes": 40,
+   "status": "DRAFT – new Expansion Pack lesson, teacher review pending; interactive demo unfinished"
+  },
+  {
+   "id": "B-COMM-02",
+   "path": "learn/textbook/index.html#/lesson/B-COMM-02",
+   "title_en": "Tell, Describe, Present",
+   "subtitle_en": "Give a short talk and describe clearly",
+   "goal_en": "Plan and give a short talk with a clear beginning, middle and end, and describe a person, place or object in English.",
+   "goal_hu": "Cél: rövid, érthető előadás: eleje, közepe, vége, és pontos leírás.",
+   "pathways": [
+    "A"
+   ],
+   "cefr": "A1–C1+",
+   "minutes": 40,
+   "status": "DRAFT – new Expansion Pack lesson, teacher review pending; interactive demo unfinished"
+  },
+  {
+   "id": "B-ENG-01",
+   "path": "learn/textbook/index.html#/lesson/B-ENG-01",
+   "title_en": "Strong Shapes: Why Triangles Hold",
+   "subtitle_en": "Build and test bridges and brackets",
+   "goal_en": "Explain why triangles make structures strong, predict which truss carries more weight, and test a printed or paper model.",
+   "goal_hu": "Cél: megérteni, miért erősek a háromszögek. Angolul tanulunk, magyarul csak segítünk.",
+   "pathways": [
+    "B",
+    "A"
+   ],
+   "cefr": "A1–C1+",
+   "minutes": 45,
+   "status": "DRAFT – new Expansion Pack lesson, teacher review pending; interactive demo unfinished"
+  },
+  {
+   "id": "B-ENG-02",
+   "path": "learn/textbook/index.html#/lesson/B-ENG-02",
+   "title_en": "From Idea to Print: Layers and Supports",
+   "subtitle_en": "Plan a simple 3D print and check the slicer preview",
+   "goal_en": "Name the main 3D-printing steps, choose layer height and supports for a simple model, and explain a failed print in English.",
+   "goal_hu": "Cél: a 3D-nyomtatás lépéseinek megértése: modell, szeletelés, támasz, első réteg.",
+   "pathways": [
+    "B",
+    "A"
+   ],
+   "cefr": "A1–C1+",
+   "minutes": 45,
+   "status": "DRAFT – new Expansion Pack lesson, teacher review pending; interactive demo unfinished"
+  },
+  {
+   "id": "B-LIFE-01",
+   "path": "learn/textbook/index.html#/lesson/B-LIFE-01",
+   "title_en": "My Daily Habit Planner",
+   "subtitle_en": "Plan a 10-minute habit and keep a streak",
+   "goal_en": "Design one small daily habit, plan when and where to do it, and describe it in English using time expressions.",
+   "goal_hu": "Cél: egy apró napi szokás megtervezése. A módszer: Szokás a kötelesség helyett – kicsi, napi, ugyanabban az időben.",
+   "pathways": [
+    "C",
+    "A"
+   ],
+   "cefr": "A1–C1+",
+   "minutes": 40,
+   "status": "DRAFT – new Expansion Pack lesson, teacher review pending; interactive demo unfinished"
+  },
+  {
+   "id": "B-LIFE-02",
+   "path": "learn/textbook/index.html#/lesson/B-LIFE-02",
+   "title_en": "Pack, Plan, Be Ready",
+   "subtitle_en": "Pack a bag for a day out and check what you need",
+   "goal_en": "Make a packing list, explain choices in English, and check a bag before leaving.",
+   "goal_hu": "Cél: csomagolási lista készítése és ellenőrzése egy napra.",
+   "pathways": [
+    "C",
+    "A"
+   ],
+   "cefr": "A1–C1+",
+   "minutes": 40,
+   "status": "DRAFT – new Expansion Pack lesson, teacher review pending; interactive demo unfinished"
+  },
+  {
+   "id": "B-MONEY-01",
+   "path": "learn/textbook/index.html#/lesson/B-MONEY-01",
+   "title_en": "Mini Market: Price, Cost and Profit",
+   "subtitle_en": "Run a pretend stall and learn money basics",
+   "goal_en": "Calculate cost, price and profit for a small product, and explain saving and budgeting in English.",
+   "goal_hu": "Cél: költség, ár és nyereség megértése játékpénzzel.",
+   "pathways": [
+    "F",
+    "A"
+   ],
+   "cefr": "A2–C1+",
+   "minutes": 45,
+   "status": "DRAFT – new Expansion Pack lesson, teacher review pending; interactive demo unfinished"
+  },
+  {
+   "id": "B-MONEY-02",
+   "path": "learn/textbook/index.html#/lesson/B-MONEY-02",
+   "title_en": "Save, Spend, Share",
+   "subtitle_en": "Make a simple weekly money plan",
+   "goal_en": "Split pretend weekly money into save, spend and share, and explain the plan in English.",
+   "goal_hu": "Cél: heti játékpénz felosztása: megtakarít, költ, megoszt.",
+   "pathways": [
+    "F",
+    "A"
+   ],
+   "cefr": "A2–C1+",
+   "minutes": 45,
+   "status": "DRAFT – new Expansion Pack lesson, teacher review pending; interactive demo unfinished"
+  },
+  {
+   "id": "B-SCI-01",
+   "path": "learn/textbook/index.html#/lesson/B-SCI-01",
+   "title_en": "Fair Tests: Does Size Change Speed?",
+   "subtitle_en": "Predict, measure, graph",
+   "goal_en": "Plan a fair test, measure with a ruler and timer, and show results in a table and graph.",
+   "goal_hu": "Cél: tisztességes kísérlet megtervezése és az eredmények ábrázolása.",
+   "pathways": [
+    "G",
+    "A"
+   ],
+   "cefr": "A2–C1+",
+   "minutes": 45,
+   "status": "DRAFT – new Expansion Pack lesson, teacher review pending; interactive demo unfinished"
+  },
+  {
+   "id": "B-SCI-02",
+   "path": "learn/textbook/index.html#/lesson/B-SCI-02",
+   "title_en": "Measure Twice: Units, Scale and Graphs",
+   "subtitle_en": "Measure carefully, convert units and show the data",
+   "goal_en": "Measure length and time with the correct unit, convert centimetres and metres, and present results in a table and a simple graph.",
+   "goal_hu": "Cél: pontos mérés, mértékegység és egyenletes skála.",
+   "pathways": [
+    "G",
+    "A"
+   ],
+   "cefr": "A1–C1+",
+   "minutes": 45,
+   "status": "DRAFT – new Expansion Pack lesson, teacher review pending; interactive demo unfinished"
+  },
+  {
+   "id": "B-STORY-01",
+   "path": "learn/textbook/index.html#/lesson/B-STORY-01",
+   "title_en": "Hero, Problem, Solution",
+   "subtitle_en": "Design a story and a character card",
+   "goal_en": "Plan a short story with a hero, a problem and a solution, and design a character card.",
+   "goal_hu": "Cél: történet tervezése: hős, probléma, megoldás.",
+   "pathways": [
+    "E",
+    "A"
+   ],
+   "cefr": "A1–C1+",
+   "minutes": 45,
+   "status": "DRAFT – new Expansion Pack lesson, teacher review pending; interactive demo unfinished"
+  },
+  {
+   "id": "B-STORY-02",
+   "path": "learn/textbook/index.html#/lesson/B-STORY-02",
+   "title_en": "Dialogue, Pictures, Comic Panels",
+   "subtitle_en": "Show a story with speech and three pictures",
+   "goal_en": "Write short dialogue, plan three comic panels, and show a feeling without only telling it.",
+   "goal_hu": "Cél: három képkockás képregény rövid párbeszéddel.",
+   "pathways": [
+    "E",
+    "A"
+   ],
+   "cefr": "A1–C1+",
+   "minutes": 45,
+   "status": "DRAFT – new Expansion Pack lesson, teacher review pending; interactive demo unfinished"
+  }
+ ],
+ "external_links": {
+  "facebook": "https://www.facebook.com/share/1FKAnd1ruK/?mibextid=wwXIfr",
+  "methodology_video": "https://www.facebook.com/share/v/1A9MS1N2Rx/?mibextid=wwXIfr",
+  "flowpoint_facebook": "https://www.facebook.com/share/1CSHcoLpX9/?mibextid=wwXIfr",
+  "flowpoint": "https://flowpointclub.hu",
+  "prime_school": "https://primeschool.hu"
+ },
+ "unconfirmed": [
+  "Camp dates",
+  "Prices",
+  "Printer status and article permission (not covered here)"
+ ],
+ "practice_library": {
+  "en": "Practice Library: 150 daily activities (A1–C1+) at learn/textbook/index.html#/practice",
+  "hu": "Gyakorlótár: 150 napi feladat (A1–C1+): learn/textbook/index.html#/practice"
+ }
+}

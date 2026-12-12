@@ -1,0 +1,19 @@
+/* AngolOn global search overlay */
+body.ag-sr-open{overflow:hidden}
+.ag-sr{position:fixed;inset:0;z-index:2000;background:rgba(20,50,50,.5);display:flex;align-items:flex-start;justify-content:center;padding:max(10px,env(safe-area-inset-top)) 10px 10px}
+.ag-sr[hidden]{display:none}
+.ag-sr-box{width:min(680px,100%);max-height:calc(100dvh - 24px);display:flex;flex-direction:column;background:#F8F1E3;border:1px solid #E3D3AE;border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.3);padding:12px;margin-top:4vh;overflow:hidden}
+.ag-sr-form{display:flex;gap:8px}
+.ag-sr-in{flex:1 1 auto;min-width:0;min-height:48px;border-radius:12px;border:2px solid #1F7A74;background:#fff;padding:0 14px;font:inherit;font-size:16px;color:#0F4A52}
+.ag-sr-x{flex:0 0 auto;min-height:48px;min-width:48px;border-radius:12px;border:1.5px solid #D9C79B;background:#fff;color:#0F4A52;font:inherit;font-weight:700;cursor:pointer;padding:0 12px}
+.ag-sr-sug{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 2px}
+.ag-sr-sug[hidden]{display:none}
+.ag-sr-sug button{min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid #CBB98F;background:#fff;color:#0F4A52;font:inherit;font-weight:700;cursor:pointer}
+.ag-sr-st{margin:10px 4px 6px;color:#6b5d3d;font-size:.9rem}
+.ag-sr-list{list-style:none;margin:0;padding:0;overflow:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:6px}
+.ag-sr-list a{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;min-height:52px;padding:8px 12px;border-radius:12px;background:#fff;border:1.5px solid transparent;color:#0F4A52;text-decoration:none}
+.ag-sr-list a.on,.ag-sr-list a:focus-visible{border-color:#1F7A74;background:#EAF5F3}
+.ag-sr-t{font-weight:800;line-height:1.25}
+.ag-sr-c{font-size:.75rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#175F5B;background:rgba(31,122,116,.12);border-radius:999px;padding:3px 9px;white-space:nowrap}
+.ag-sr-o{grid-column:1/-1;font-size:.85rem;color:#6b5d3d}
+@media(max-width:600px){.ag-sr{padding:max(6px,env(safe-area-inset-top)) 6px 6px}.ag-sr-box{margin-top:0;max-height:calc(100dvh - 12px);border-radius:14px}}
