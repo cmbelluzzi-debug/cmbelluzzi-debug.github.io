@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en" data-root="../" data-bare>
+<head><meta name="robots" content="noindex,nofollow"><script src="/demo/shim.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Build identifier</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:640px;margin:24px auto;padding:0 16px;background:#0f1b2a;color:#e8f1f8}code{background:#1b2d42;padding:2px 6px;border-radius:6px}button,a.b{display:inline-block;font:inherit;padding:10px 16px;border-radius:10px;border:0;background:#4aa8e8;color:#04121f;margin:6px 6px 6px 0;text-decoration:none;cursor:pointer}dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 14px}dt{color:#9fb7c8}</style></head>
+<body><h1>Which version is running?</h1>
+<dl><dt>Build (server)</dt><dd id="srv">…</dd><dt>Page loaded from</dt><dd id="orig"></dd><dt>Service worker</dt><dd id="sw">…</dd><dt>Caches</dt><dd id="caches">…</dd><dt>Mobile Plus build</dt><dd id="mob">…</dd></dl>
+<p>If the build shown on your computer differs from the one Chris sent, press the button. It removes this site's cached copies and service worker on this browser only, then reloads. Saved learner progress is not touched.</p>
+<button id="reset">Clear cached copies and reload</button><a class="b" href="../">Back to the site</a>
+<script>
+(async()=>{const q=s=>document.getElementById(s);q('orig').textContent=location.origin;
+ try{const v=await (await fetch('../version.json',{cache:'no-store'})).json();q('srv').innerHTML='<code>'+v.build+'</code>'}catch(e){q('srv').textContent='unavailable'}
+ try{const v=await (await fetch('../mobile/build.json',{cache:'no-store'})).json();q('mob').innerHTML='<code>'+v.build+'</code>'}catch(e){q('mob').textContent='not included'}
+ try{const r=await navigator.serviceWorker.getRegistrations();q('sw').textContent=r.length?r.length+' registered':'none'}catch(e){q('sw').textContent='not supported'}
+ try{q('caches').textContent=(await caches.keys()).join(', ')||'none'}catch(e){q('caches').textContent='not supported'}
+ q('reset').onclick=async()=>{try{for(const r of await navigator.serviceWorker.getRegistrations())await r.unregister();for(const k of await caches.keys())await caches.delete(k)}catch(e){}location.replace('./?fresh='+Date.now())};
+})();
+</script><script src="/demo/ribbon.js"></script></body></html>
