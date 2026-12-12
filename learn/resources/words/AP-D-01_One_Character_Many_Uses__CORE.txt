@@ -1,0 +1,10 @@
+model = modell
+mesh = háló (poligonháló)
+watertight = zárt, vízzáró
+texture = textúra
+rig = csontváz (animációs)
+parametric = paraméteres
+export = exportál
+scale = méretez; lépték
+support = támasz
+base = talp, alap

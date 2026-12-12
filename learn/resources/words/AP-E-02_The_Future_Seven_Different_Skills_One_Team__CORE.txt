@@ -1,0 +1,8 @@
+team = csapat
+role = szerep
+strength = erősség
+agree = egyetért
+disagree = nem ért egyet
+plan = terv
+responsible = felelős
+cooperate = együttműködik

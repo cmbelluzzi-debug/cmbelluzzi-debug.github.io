@@ -1,0 +1,8 @@
+AI can help me practise English. = artificial intelligence (mesterséges intelligencia)
+My prompt was too short. = prompt (utasítás, kérés (AI-nak))
+Use a reliable source. = reliable (megbízható)
+What is your source? = source (forrás)
+My address is private. = private (magán, személyes)
+Check the answer. = check (ellenőriz)
+The AI made a mistake. = mistake (hiba)
+I credit the AI tool I used. = credit (feltüntet (forrást))

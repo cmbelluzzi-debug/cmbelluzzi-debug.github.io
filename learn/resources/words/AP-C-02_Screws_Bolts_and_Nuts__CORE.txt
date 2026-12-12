@@ -1,0 +1,10 @@
+screw = csavar
+bolt = (menetes) csavar, csavarorsó
+nut = anya (csavaranya)
+thread = menet
+screwdriver = csavarhúzó
+spanner = villáskulcs
+Allen key = imbuszkulcs
+tighten = meghúz
+loosen = meglazít
+clockwise = az óramutató járásával megegyezően

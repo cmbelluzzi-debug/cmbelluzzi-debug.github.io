@@ -1,0 +1,8 @@
+artificial intelligence = mesterséges intelligencia
+prompt = utasítás, kérés (AI-nak)
+reliable = megbízható
+source = forrás
+private = magán, személyes
+check = ellenőriz
+mistake = hiba
+credit = feltüntet (forrást)

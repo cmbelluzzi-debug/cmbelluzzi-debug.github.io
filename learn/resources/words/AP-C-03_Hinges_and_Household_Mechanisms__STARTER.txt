@@ -1,0 +1,6 @@
+hinge = zsanér, pánt
+leaf = (zsanér)szárny
+pin = csap
+squeak = nyikorog
+rotate = forog, elfordul
+angle = szög

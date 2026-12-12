@@ -1,0 +1,8 @@
+The cost is 120 forints. = cost (költség)
+The price is 800 forints. = price (ár)
+Our profit is 500 forints. = profit (nyereség, haszon)
+Our customers are parents. = customer (vásárló)
+Our budget is 5000 forints. = budget (költségvetés)
+Personalisation adds value. = value (érték)
+PLA is the material. = material (anyag)
+My estimate is 40 minutes. = estimate (becslés; megbecsül)

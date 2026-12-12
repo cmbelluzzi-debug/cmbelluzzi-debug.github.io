@@ -1,0 +1,8 @@
+A crowbar is a lever. = lever (emelő)
+Move the fulcrum to the left. = fulcrum (forgáspont, alátámasztási pont)
+The load is two weights. = load (teher)
+I need less effort now. = effort (erő (kifejtett erő))
+The lever is in balance. = balance (egyensúly; egyensúlyban van)
+Measure the distance from the fulcrum. = distance (távolság)
+Gravity is a force. = force (erő)
+I predict it will balance. = predict (előre jelez, megjósol)

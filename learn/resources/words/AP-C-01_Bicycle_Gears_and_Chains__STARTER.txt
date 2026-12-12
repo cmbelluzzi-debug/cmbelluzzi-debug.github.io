@@ -1,0 +1,6 @@
+gear = fogaskerék / sebesség (kerékpáron)
+chain = lánc
+chainring = első lánckerék
+cog = hátsó fogaskerék (racsni)
+pedal = pedál
+ratio = arány

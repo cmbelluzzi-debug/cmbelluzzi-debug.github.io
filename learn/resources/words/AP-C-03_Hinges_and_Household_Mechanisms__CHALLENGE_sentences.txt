@@ -1,0 +1,8 @@
+The hinge is loose. = hinge (zsanér, pánt)
+Each leaf has two screws. = leaf ((zsanér)szárny)
+Oil the pin. = pin (csap)
+The door squeaks. = squeak (nyikorog)
+The door rotates on the hinge. = rotate (forog, elfordul)
+The angle is 90 degrees. = angle (szög)
+The hinge is screwed to the frame. = frame (keret, (ajtó)tok)
+Turn the handle. = handle (kilincs, fogantyú)

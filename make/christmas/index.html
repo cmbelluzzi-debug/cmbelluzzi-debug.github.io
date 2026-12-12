@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="hu" data-root="../../" data-page="make" data-title-key="xmas.title">
+<head><meta name="robots" content="noindex,nofollow"><script src="/demo/shim.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- NOTE: <base> makes every relative URL on this page resolve from learn/textbook/ (needed by the reused lesson components).
+     data-root="../../" is therefore relative to learn/textbook/ and points at the site root. -->
+<base href="../../learn/textbook/">
+<title>AngolOn</title>
+<link rel="icon" href="../../shared/img/portal.webp">
+<link rel="stylesheet" href="../../shared/css/angolon.css">
+<link rel="stylesheet" href="css/textbook.css">
+<link rel="stylesheet" href="css/unified-theme.css">
+<link rel="stylesheet" href="../../shared/css/identity.css?v=7">
+</head>
+<body>
+<main id="main">
+<div class="wrap page-head"><h1 data-i18n="xmas.title"></h1><p class="lead" data-i18n="xmas.lead"></p>
+  <div class="what3"><div><b data-i18n="ui.whatis"></b><span data-i18n="xmas.what"></span></div>
+  <div><b data-i18n="ui.why"></b><span data-i18n="xmas.why"></span></div>
+  <div><b data-i18n="ui.next"></b><span data-i18n="xmas.next"></span></div></div></div>
+<section class="section" style="padding-top:4px"><div class="wrap">
+  <div class="grid" data-lessons="AP-X-01"></div>
+  <h2 style="margin-top:24px" data-i18n="xmas.models"></h2>
+  <div class="card" data-mount="model-viewer" data-props='{"models":["star_ornament","snowflake_ornament","gift_box","name_tag"]}'></div>
+  <div id="model-table" class="grid" style="margin-top:12px" data-filter="star_ornament,snowflake_ornament,gift_box,name_tag"></div>
+  <h2 style="margin-top:24px" data-i18n="xmas.words"></h2>
+  <p data-i18n="xmas.words.d"></p>
+  <p><a class="btn btn-teal" data-href="words/#lists" data-i18n="words.lists"></a>
+     <a class="btn btn-ghost" href="../resources/pdf/Christmas_Maker_Workshop_Pack_2026-11-28.pdf" data-i18n="xmas.pdf"></a></p>
+  <h2 style="margin-top:24px" data-i18n="xmas.badges"></h2>
+  <p data-i18n="xmas.badges.d"></p>
+  <div class="note danger" data-i18n="make.safety.d"></div>
+</div></section>
+</main>
+<div id="audiobar" class="audiobar hidden"><button id="ab-play" aria-label="Play/Pause">▶</button><div class="ab-info"><div id="ab-title">…</div><div class="ab-prog"><div id="ab-fill"></div></div></div><select id="ab-rate" aria-label="Speed"><option value="0.8">0.8×</option><option value="1" selected>1×</option><option value="1.2">1.2×</option></select><button id="ab-close" aria-label="Close">✕</button></div>
+<script src="../../config/site.config.js"></script>
+<script src="../../i18n/i18n.bundle.js"></script>
+<script src="../../data/site-index.js"></script>
+<script src="data/bundle.js"></script>
+<script src="js/config.js"></script><script src="js/i18n.js"></script><script src="js/audio.js"></script><script src="js/ui.js"></script><script src="js/bridge.js"></script>
+<script src="js/components/basic.js"></script><script src="js/components/mechanisms.js"></script><script src="js/components/making.js"></script>
+<script src="js/components/sorters.js"></script><script src="js/components/viewer.js"></script><script src="js/components/portal.js"></script>
+<script src="../../shared/js/angolon.js"></script>
+<script src="../../shared/js/titan-kb.js"></script>
+<script src="../../shared/js/titan.js"></script>
+<script src="../../shared/js/mini-teach.js"></script>
+<script>
+(function(){
+  const A = Angolon;
+  function mountAll(){ document.querySelectorAll('[data-mount]').forEach(el => { el.innerHTML=''; AP.mount(el.dataset.mount, el, el.dataset.props ? JSON.parse(el.dataset.props) : {}); }); }
+  function lessons(){
+    document.querySelectorAll('[data-lessons]').forEach(box => { box.innerHTML='';
+      box.dataset.lessons.split(',').forEach(id => { const l = ANGOLON_INDEX.lessons.find(x=>x.id===id); if(!l) return;
+        const a=document.createElement('a'); a.className='card'; a.href=A.href(l.href);
+        a.innerHTML=`<img class="thumb" src="${A.root}${l.hero}" alt="" style="object-fit:contain;background:#eef3ff"><span class="tag">${A.esc(l.id)} · ${A.esc(l.minutes)} min</span><h3>${A.esc(l.title)}</h3><p>${A.esc(l.subtitle)}</p>`; box.append(a); }); });
+  }
+  function models(){
+    const box=document.getElementById('model-table'); if(!box) return; const want=(box.dataset.filter||'').split(',').filter(Boolean);
+    const ms=(AP_DATA.models||[]).filter(m=>!want.length||want.includes(m.id));
+    box.innerHTML=ms.map(m=>`<div class="card"><img class="thumb" src="${m.preview||''}" alt="" style="object-fit:contain;background:#f7f9ff"><h3>${A.esc(m.title)}</h3><p>${A.esc(m.description||'')}</p>${m.notes?`<p class="note" style="font-size:.82rem">${A.esc(m.notes)}</p>`:''}<div style="display:flex;gap:6px;flex-wrap:wrap">${(m.files||[]).map(f=>`<a class="btn btn-ghost btn-small" href="${f.path}" download>${A.esc(f.label)}</a>`).join('')}</div></div>`).join('');
+  }
+  window.addEventListener('angolon:ready', () => { mountAll(); lessons(); models(); });
+})();
+</script>
+<script src="/demo/ribbon.js"></script></body>
+</html>

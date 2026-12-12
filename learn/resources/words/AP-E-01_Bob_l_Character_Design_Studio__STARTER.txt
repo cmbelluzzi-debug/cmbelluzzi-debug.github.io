@@ -1,0 +1,6 @@
+character = szereplő
+brave = bátor
+curious = kíváncsi
+villain = gonosz szereplő
+hero = hős
+skill = képesség, készség

@@ -1,0 +1,9 @@
+troubleshoot = hibát elhárít
+warping = vetemedés
+stringing = szálhúzás
+under-extrusion = alulextrudálás
+adhesion = tapadás
+clog = dugulás
+maintenance = karbantartás
+inspect = megvizsgál
+defect = hiba

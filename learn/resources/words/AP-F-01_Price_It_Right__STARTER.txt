@@ -1,0 +1,6 @@
+cost = költség
+price = ár
+profit = nyereség, haszon
+customer = vásárló
+budget = költségvetés
+value = érték

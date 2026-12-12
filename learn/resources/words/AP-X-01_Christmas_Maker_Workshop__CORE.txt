@@ -1,0 +1,10 @@
+ornament = (karácsonyfa)dísz
+decoration = díszítés, dekoráció
+gift = ajándék
+wrap = becsomagol
+personalised = személyre szabott
+ribbon = szalag
+snowflake = hópehely
+grateful = hálás
+celebrate = ünnepel
+handmade = kézzel készített

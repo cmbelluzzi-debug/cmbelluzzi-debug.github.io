@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="hu" data-root="../../" data-page="make" data-title-key="make.title">
+<head><meta name="robots" content="noindex,nofollow"><script src="/demo/shim.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- NOTE: <base> makes every relative URL on this page resolve from learn/textbook/ (needed by the reused lesson components).
+     data-root="../../" is therefore relative to learn/textbook/ and points at the site root. -->
+<base href="../learn/textbook/">
+<title>AngolOn</title>
+<link rel="icon" href="../../shared/img/portal.webp">
+<link rel="stylesheet" href="../../shared/css/angolon.css">
+<link rel="stylesheet" href="../../shared/css/identity.css?v=7">
+<style>#main [hidden],#audiobar[hidden]{display:none!important}</style>
+</head>
+<body>
+<main id="main">
+<section class="page-banner"><div class="wrap"><div data-back-slot><span class="eyebrow" data-i18n="make.k"></span><h1 data-i18n="make.title"></h1><p class="lead" data-i18n="make.lead"></p></div><div><img src="../../shared/media/chrisler-miniature-concept.webp" alt="" style="object-position:top"><p class="caption" style="margin:6px 0 0" data-i18n="make.img.cap"></p></div></div></section>
+<div class="wrap" style="margin-top:22px"><div class="what3"><div><b data-i18n="ui.whatis"></b><span data-i18n="make.what"></span></div>
+  <div><b data-i18n="ui.why"></b><span data-i18n="make.why"></span></div>
+  <div><b data-i18n="ui.next"></b><span data-i18n="make.next"></span></div></div></div>
+<section class="section soft" id="fundraiser"><div class="wrap">
+  <div class="card feature"><img src="../../shared/media/bake-sale-goods.webp" alt=""><div class="body">
+    <span class="eyebrow" data-i18n="pk.fund"></span><p style="font-size:2.2rem;margin:0;font-weight:900;color:var(--night)" data-fund="amount"></p>
+    <p data-i18n="make.fund.d"></p><p class="caption" data-fund="status"></p>
+    <p class="caption" data-i18n="make.fund.sep"></p></div></div>
+  <div class="card feature" style="margin-top:18px"><div class="body">
+    <span class="tag ai" data-i18n="tag.aiart"></span><h2 style="margin:0" data-i18n="make.mini.t"></h2><p data-i18n="make.mini.d"></p>
+    <a class="btn btn-light btn-small" data-href="learn/textbook/index.html#/lesson/AP-D-01" data-i18n="make.mini.lesson" style="align-self:flex-start"></a></div>
+    <img src="../../shared/media/chrisler-and-mini.webp" alt=""></div>
+</div></section>
+
+<section class="section" style="padding-top:4px"><div class="wrap">
+  <nav style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px">
+    <a class="btn btn-ghost btn-small" href="../../make/#printer" data-i18n="make.nav.printer"></a><a class="btn btn-ghost btn-small" href="../../make/#safety" data-i18n="make.nav.safety"></a>
+    <a class="btn btn-ghost btn-small" href="../../make/#slicing" data-i18n="make.nav.slicing"></a><a class="btn btn-ghost btn-small" href="../../make/#models" data-i18n="make.nav.models"></a>
+    <a class="btn btn-ghost btn-small" href="../../make/#projects" data-i18n="make.nav.projects"></a><a class="btn btn-gold btn-small" data-href="make/christmas/" data-i18n="xmas.title"></a>
+  </nav>
+  <p class="note" id="make-plus">
+    <span id="make-plus-message"></span> <a data-href="plus/" data-i18n="nav.plus"></a>
+  </p>
+  <h2 id="printer" data-i18n="make.printer"></h2><p data-i18n="make.printer.d"></p>
+  <div class="card" hidden data-mount="parts-explorer"></div>
+  <h2 id="safety" style="margin-top:28px" data-i18n="make.safety"></h2>
+  <div class="note danger" data-i18n="make.safety.d"></div>
+  <div class="card" style="margin-top:10px" hidden data-mount="hazard-spotter"></div>
+  <h2 id="slicing" style="margin-top:28px" data-i18n="make.slicing"></h2><p data-i18n="make.slicing.d"></p>
+  <div class="card" hidden data-mount="slicer-sim"></div>
+  <div class="grid" id="make-calculators" style="margin-top:12px" hidden><div class="card"><h3 data-i18n="make.filament"></h3><div hidden data-mount="filament-chooser"></div></div>
+  <div class="card"><h3 data-i18n="make.cost"></h3><div hidden data-mount="cost-calculator"></div></div></div>
+  <h2 id="models" style="margin-top:28px" data-i18n="make.models"></h2><p data-i18n="make.models.d"></p>
+  <div class="card" hidden data-mount="model-viewer" data-props='{"previewOnly":true,"models":["name_tag","star_ornament","snowflake_ornament","gift_box","phone_stand","game_pawn","badge_token","gear_pair","lever_kit","bolt_nut_demo","hinge_demo","calibration_cube","chrisler_miniature_50mm","titan_standing_miniature_50mm","murka_miniature_50mm","hoofkoff_miniature_50mm"]}'></div>
+  <div class="note" style="margin-top:10px" data-i18n="make.models.honest"></div>
+  <div id="model-table" class="grid" style="margin-top:12px"></div>
+  <h2 id="projects" style="margin-top:28px" data-i18n="make.lessons"></h2>
+  <div class="grid" data-lessons="AP-B-BL1,AP-B-BL2,AP-B-BL3,AP-B-BL4,AP-B-BL5,AP-B-BL6,AP-B-01,AP-C-01,AP-C-02,AP-C-03,AP-G-01,AP-D-01,AP-F-01"></div>
+  <h2 style="margin-top:28px" data-i18n="make.official"></h2>
+  <p><a class="btn btn-teal" data-ext="bambuAcademy">Bambu Lab Academy</a> <a class="btn btn-teal" data-ext="bambuStudio">Bambu Studio</a>
+     <a class="btn btn-ghost" href="../resources/pdf/Bambu_Lab_P1S_Mastery_Pathway_2026-11-28.pdf" data-i18n="make.pdf"></a>
+     <a class="btn btn-ghost" href="../resources/pdf/Printing_Operations_and_Achievement_System_2026-11-28.pdf" data-i18n="make.ops"></a></p>
+  <p class="note info" data-i18n="make.why"></p>
+</div></section>
+</main>
+<div id="audiobar" class="audiobar hidden" hidden><button id="ab-play" aria-label="Play/Pause">▶</button><div class="ab-info"><div id="ab-title">…</div><div class="ab-prog"><div id="ab-fill"></div></div></div><select id="ab-rate" aria-label="Speed"><option value="0.8">0.8×</option><option value="1" selected>1×</option><option value="1.2">1.2×</option></select><button id="ab-close" aria-label="Close">✕</button></div>
+<script src="../../config/site.config.js"></script>
+<script src="../../i18n/i18n.bundle.js"></script>
+<script src="../../data/site-index.js"></script>
+<script src="../../shared/js/angolon.js"></script>
+<script src="../../shared/js/titan-kb.js"></script>
+<script src="../../shared/js/titan.js"></script>
+<script src="../../shared/js/mini-teach.js"></script>
+<script>
+(function(){
+  const A = Angolon;
+  function mountAll(){ document.querySelectorAll('[data-mount]').forEach(el => { AP.mount(el.dataset.mount, el, el.dataset.props ? JSON.parse(el.dataset.props) : {}); el.hidden=false; }); }
+  function lessons(){
+    document.querySelectorAll('[data-lessons]').forEach(box => { box.innerHTML='';
+      box.dataset.lessons.split(',').forEach(id => { const l = ANGOLON_INDEX.lessons.find(x=>x.id===id); if(!l) return;
+        const a=document.createElement('a'); a.className='card'; a.href=A.href(l.href);
+        a.innerHTML=`<img class="thumb" src="${A.root}${l.hero}" alt="" style="object-fit:contain;background:#eef3ff"><span class="tag">${A.esc(l.id)} · ${A.esc(l.minutes)} min</span><h3>${A.esc(l.title)}</h3><p>${A.esc(l.subtitle)}</p>`; box.append(a); }); });
+  }
+  function models(){
+    const box=document.getElementById('model-table'); if(!box) return; const want=(box.dataset.filter||'').split(',').filter(Boolean);
+    const ms=(AP_DATA.models||[]).filter(m=>!want.length||want.includes(m.id));
+    box.innerHTML=ms.map(m=>`<div class="card"><img class="thumb" src="${m.preview||''}" alt="" style="object-fit:contain;background:#f7f9ff"><h3>${A.esc(m.title)}</h3><p>${A.esc(m.description||'')}</p>${m.notes?`<p class="note" style="font-size:.82rem">${A.esc(m.notes)}</p>`:''}<div style="display:flex;gap:6px;flex-wrap:wrap">${(m.files||[]).filter(f=>f.path.endsWith('.glb')).map(f=>`<a class="btn btn-ghost btn-small" href="${f.path}" download>${A.esc(f.label)}</a>`).join('')}</div></div>`).join('');
+  }
+  const notice = document.getElementById('make-plus');
+  const message = document.getElementById('make-plus-message');
+  const showMessage = () => {
+    message.textContent = A.lang()==='hu' ? 'Az interaktív eszközök az AngolOn Plus részei.' : 'The interactive tools are included with AngolOn Plus.';
+  };
+  const load = src => new Promise((resolve,reject) => {
+    const script = document.createElement('script');
+    script.src=src; script.onload=resolve; script.onerror=reject;
+    document.head.append(script);
+  });
+  async function loadMemberTools(){
+    const response = await fetch('../../api/access',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'});
+    if (!response.ok || !(await response.json()).plus) return;
+    for (const href of ['css/textbook.css','css/unified-theme.css']) {
+      const css = document.createElement('link'); css.rel='stylesheet'; css.href=href; document.head.append(css);
+    }
+    for (const src of ['data/bundle.js','js/config.js','js/i18n.js','js/audio.js','js/ui.js','js/bridge.js','js/components/basic.js','js/components/mechanisms.js','js/components/making.js','js/components/sorters.js','js/components/viewer.js','js/components/portal.js']) {
+      await load(src);
+    }
+    mountAll(); lessons(); models();
+    document.getElementById('make-calculators').hidden=false;
+    notice.hidden=true;
+  }
+  window.addEventListener('angolon:lang',showMessage);
+  window.addEventListener('angolon:ready', () => {
+    showMessage();
+    loadMemberTools().catch(() => {
+      message.textContent=A.lang()==='hu' ? 'Az interaktív eszközök most nem tölthetők be.' : 'The interactive tools could not load.';
+    });
+  });
+})();
+</script>
+<script>(function(){const f=Angolon.config.fundraiser||{};function r(){const L=Angolon.lang();document.querySelectorAll('#fundraiser [data-fund]').forEach(el=>{el.textContent=el.dataset.fund==='amount'?new Intl.NumberFormat(L==='hu'?'hu-HU':'en-GB').format(f.raisedHUF)+' Ft':(f['status_'+L]||'');});}window.addEventListener('angolon:ready',r);window.addEventListener('angolon:lang',r);})();</script>
+<script src="/demo/ribbon.js"></script></body>
+</html>

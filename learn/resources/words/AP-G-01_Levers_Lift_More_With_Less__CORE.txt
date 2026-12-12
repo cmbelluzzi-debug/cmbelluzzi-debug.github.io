@@ -1,0 +1,8 @@
+lever = emelő
+fulcrum = forgáspont, alátámasztási pont
+load = teher
+effort = erő (kifejtett erő)
+balance = egyensúly; egyensúlyban van
+distance = távolság
+force = erő
+predict = előre jelez, megjósol
