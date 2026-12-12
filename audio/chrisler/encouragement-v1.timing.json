@@ -1,0 +1,26 @@
+{
+ "schema": "angolon.chrisler-timing.v1",
+ "method": "Sentence cues estimated from the amplitude envelope (speech onset/offset and pauses) with syllable-count placement; about +/-0.4 s. Replace with word-level timings from Codex when available.",
+ "cues": [
+  {
+   "t0": 0.12,
+   "t1": 1.8,
+   "text": "Don’t worry about making mistakes."
+  },
+  {
+   "t0": 1.8,
+   "t1": 2.63,
+   "text": "That’s part of learning."
+  },
+  {
+   "t0": 2.63,
+   "t1": 4.14,
+   "text": "You don’t have to speak perfectly."
+  },
+  {
+   "t0": 4.14,
+   "t1": 5.82,
+   "text": "You just have to be willing to try."
+  }
+ ]
+}

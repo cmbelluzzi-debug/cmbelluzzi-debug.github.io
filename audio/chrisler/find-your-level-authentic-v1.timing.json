@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "local word alignment grouped into canonical sentences; review playback in browser",
+  "cues": [
+    {
+      "t0": 0.3,
+      "t1": 5.0,
+      "text": "Let’s find out where you are with your English, so we can figure out where to go next."
+    }
+  ]
+}
