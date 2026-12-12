@@ -1,0 +1,11 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "local word alignment grouped into canonical sentences; review playback in browser",
+  "cues": [
+    {
+      "t0": 0,
+      "t1": 1.18,
+      "text": "Angolon Plus."
+    }
+  ]
+}
