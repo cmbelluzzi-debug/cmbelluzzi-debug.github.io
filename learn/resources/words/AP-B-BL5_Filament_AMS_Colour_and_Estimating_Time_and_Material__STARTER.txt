@@ -1,0 +1,6 @@
+PLA = PLA
+PETG = PETG
+flexible = rugalmas
+moisture = nedvesség
+purge = (anyag) kiöblítés
+estimate = becsül

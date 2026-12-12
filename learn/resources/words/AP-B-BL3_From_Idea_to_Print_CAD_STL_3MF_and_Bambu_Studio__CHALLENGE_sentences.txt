@@ -1,0 +1,8 @@
+I designed it in CAD. = CAD (CAD (számítógépes tervezés))
+Start with a sketch. = sketch (vázlat)
+Bambu Studio is a slicer. = slicer (szeletelő program)
+Slice the model. = slice (szeletel)
+STL is a file format. = file format (fájlformátum)
+Save the project as 3MF. = project (projekt)
+Put two tags on the plate. = plate (tálca)
+Check the preview for problems. = preview (előnézet)

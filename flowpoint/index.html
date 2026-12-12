@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="hu" data-root="../" data-page="flowpoint" data-title-key="fp.title">
+<head><meta name="robots" content="noindex,nofollow"><script src="/demo/shim.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Angolon</title>
+<meta name="theme-color" content="#F6EFDF">
+<link rel="icon" href="../shared/img/portal.webp">
+<link rel="stylesheet" href="../shared/css/angolon.css">
+<link rel="stylesheet" href="../shared/css/identity.css?v=7">
+<link rel="stylesheet" href="../shared/css/platform.css">
+</head>
+<body>
+<main id="main">
+<section class="page-banner"><div class="wrap"><div data-back-slot><span class="eyebrow" data-i18n="fp.k"></span><h1 data-i18n="fp.title"></h1><p class="lead" data-i18n="fp.lead"></p>
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-red" data-href="contact/#registration" data-i18n="fp.join.reg"></a><a class="btn btn-light" data-ext="flowpointSite">flowpointclub.hu ↗</a></div></div>
+  <figure class="fx-photo" style="margin:0 auto"><div class="cover-frame" style="padding:10px;background:#dfe7e1"><img src="../shared/media/flowpoint-chris-speaking.webp" alt="Chris speaking at a FlowPoint event" width="272" height="530" style="width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;border-radius:12px;box-shadow:none"></div>
+  <figcaption class="caption"><span class="tag photo" data-i18n="tag.photo"></span> <span data-i18n="fp.photo.cap"></span></figcaption></figure>
+</div></section>
+<section class="section"><div class="wrap">
+  <div class="note info" data-i18n="fp.separate"></div>
+  <div class="g3" style="margin-top:18px">
+    <div class="card"><span class="ico">🌐</span><h3 data-i18n="fp.site.t"></h3><p data-i18n="fp.site.d"></p><div style="margin-top:auto"><a class="btn btn-teal btn-small" data-ext="flowpointSite" data-i18n="fp.site.open"></a></div></div>
+    <div class="card"><span class="ico" style="color:#1877F2" data-fbicon></span><h3 data-i18n="fp.fb.t"></h3><p data-i18n="fp.fb.d"></p><div style="margin-top:auto"><a class="btn btn-small" style="background:#1877F2;color:#fff" data-ext="flowpointFacebook" data-i18n="fp.fb.open"></a></div></div>
+    <div class="card"><span class="ico">✍️</span><h3 data-i18n="fp.join.t"></h3><p data-i18n="fp.join.d"></p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:auto"><a class="btn btn-red btn-small" data-href="contact/#registration" data-i18n="fp.join.reg"></a><a class="btn btn-light btn-small" id="fp-mail" data-i18n="fp.join.mail"></a></div>
+      <p class="caption" data-i18n="fp.donate.note"></p></div>
+  </div>
+</div></section>
+<section class="section soft"><div class="wrap g2">
+  <div class="card"><h2 style="margin:0" data-i18n="fp.what.t"></h2><ul style="margin:4px 0 0;padding-left:20px"><li data-i18n="fp.what.1"></li><li data-i18n="fp.what.2"></li><li data-i18n="fp.what.3"></li><li data-i18n="fp.what.4"></li></ul></div>
+  <div class="card"><h2 style="margin:0" data-i18n="fp.dream.t"></h2><p data-i18n="fp.dream.d"></p><p class="quote" data-i18n="fp.quote"></p><p class="caption" data-i18n="fp.quote.src"></p></div>
+</div></section>
+</main>
+<script src="../config/site.config.js"></script>
+<script src="../i18n/i18n.bundle.js"></script>
+<script src="../data/site-index.js"></script>
+<script src="../shared/js/angolon.js"></script>
+<script src="../shared/js/titan-kb.js"></script>
+<script src="../shared/js/titan.js"></script>
+<script src="../shared/js/mini-teach.js"></script>
+<script>(function(){ const A=window.Angolon, e=(A.config.contact||{}).flowpointEmail, a=document.getElementById('fp-mail'); if(e) a.href='mailto:'+e; else { a.removeAttribute('href'); a.classList.add('is-disabled'); }
+ document.querySelectorAll('[data-fbicon]').forEach(x => x.innerHTML = A.fbIcon.replace('width="20" height="20"','width="34" height="34"')); })();</script>
+<script src="/demo/ribbon.js"></script></body>
+</html>

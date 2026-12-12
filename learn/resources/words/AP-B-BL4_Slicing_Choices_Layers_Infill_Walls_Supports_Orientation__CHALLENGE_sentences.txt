@@ -1,0 +1,8 @@
+The layer height is 0.2 mm. = layer height (rétegvastagság)
+15% infill is enough. = infill (kitöltés)
+Use three walls for strength. = wall (fal (külső héj))
+This overhang needs support. = overhang (túlnyúlás)
+Change the orientation. = orientation (tájolás)
+More walls increase strength. = strength (szilárdság)
+Speed versus quality is a trade-off. = trade-off (kompromisszum)
+Print a draft first. = draft (vázlat(nyomat), próba)

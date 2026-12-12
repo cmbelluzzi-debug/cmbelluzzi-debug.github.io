@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="hu" data-root="../" data-page="install" data-title-key="pwa.t">
+<head><meta name="robots" content="noindex,nofollow"><script src="/demo/shim.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AngolOn</title>
+<meta name="theme-color" content="#F6EFDF">
+<link rel="icon" href="../shared/img/portal.webp">
+<link rel="stylesheet" href="../shared/css/angolon.css">
+<link rel="stylesheet" href="../shared/css/identity.css?v=7">
+<link rel="stylesheet" href="../shared/css/platform.css">
+</head>
+<body>
+<main id="main">
+<section class="page-banner"><div class="wrap"><div data-back-slot><span class="eyebrow">App</span><h1 data-i18n="pwa.t"></h1><p class="lead" data-i18n="pwa.lead"></p><button type="button" class="pl-btn" id="ins-go" hidden data-i18n="pwa.btn"></button></div><div><img src="../shared/icons/icon-512.png" alt="Angolon app icon" width="240" height="240" style="max-width:240px;border-radius:36px;margin:auto"></div></div></section>
+<section class="section"><div class="wrap"><div class="ins-steps">
+  <div class="card"><h3 data-i18n="pwa.ios.t"></h3><ol><li data-i18n="pwa.ios.1"></li><li data-i18n="pwa.ios.2"></li><li data-i18n="pwa.ios.3"></li></ol></div>
+  <div class="card"><h3 data-i18n="pwa.and.t"></h3><ol><li data-i18n="pwa.and.1"></li><li data-i18n="pwa.and.2"></li></ol><p><span data-i18n="pwa.btn"></span>: <small id="ins-state"></small></p></div>
+</div><p class="note info" style="margin-top:16px" data-i18n="pwa.offline"></p></div></section>
+</main>
+<script src="../config/site.config.js"></script>
+<script src="../i18n/i18n.bundle.js"></script>
+<script src="../data/site-index.js"></script>
+<script src="../shared/js/angolon.js"></script>
+<script src="../shared/js/titan-kb.js"></script>
+<script src="../shared/js/titan.js"></script>
+<script src="../shared/js/mini-teach.js"></script>
+<script>(function(){ const A = window.Angolon, b = document.getElementById('ins-go'), s = document.getElementById('ins-state');
+  const sync = () => { b.hidden = !A.install.available(); s.textContent = A.install.available() ? '✓' : (matchMedia('(display-mode: standalone)').matches ? (A.lang() === 'en' ? 'already installed' : 'már telepítve') : '—'); };
+  b.onclick = () => A.install.prompt().then(sync); window.addEventListener('angolon:installable', sync); sync(); })();</script>
+<script src="/demo/ribbon.js"></script></body>
+</html>

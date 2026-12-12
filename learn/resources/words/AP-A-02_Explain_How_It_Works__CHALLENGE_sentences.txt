@@ -1,0 +1,8 @@
+Follow the instructions. = instruction (utasítás)
+First, close the jaws. = first (először)
+Then press zero. = then (aztán)
+Finally, test it. = finally (végül)
+Explain how it works. = explain (elmagyaráz)
+A hinge is a simple mechanism. = mechanism (szerkezet, mechanizmus)
+The function of the nozzle is to melt plastic. = function (funkció, rendeltetés)
+A caliper is used for measuring. = is used for (arra használják, hogy)

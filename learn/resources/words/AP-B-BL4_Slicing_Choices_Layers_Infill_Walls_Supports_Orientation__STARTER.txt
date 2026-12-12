@@ -1,0 +1,6 @@
+layer height = rétegvastagság
+infill = kitöltés
+wall = fal (külső héj)
+overhang = túlnyúlás
+orientation = tájolás
+strength = szilárdság

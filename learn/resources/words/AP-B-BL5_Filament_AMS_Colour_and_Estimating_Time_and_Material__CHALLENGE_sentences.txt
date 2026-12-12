@@ -1,0 +1,8 @@
+We use PLA in class. = PLA (PLA)
+The phone stand is PETG. = PETG (PETG)
+TPU is flexible. = flexible (rugalmas)
+Moisture ruins filament. = moisture (nedvesség)
+Purge waste is plastic we throw away. = purge ((anyag) kiöblítés)
+Estimate the time first. = estimate (becsül)
+The printing schedule is on the wall. = schedule (ütemterv)
+Filament consumption is 12 grams. = consumption (fogyasztás)

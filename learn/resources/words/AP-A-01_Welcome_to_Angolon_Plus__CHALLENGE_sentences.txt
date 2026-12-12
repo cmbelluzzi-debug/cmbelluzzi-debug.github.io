@@ -1,0 +1,8 @@
+I chose the engineering pathway. = pathway (tanulási útvonal)
+My goal is to print my own name tag. = goal (cél)
+Measuring is a useful skill. = skill (készség)
+My English level is A2. = level (szint)
+I earned the Safety Certified badge. = badge (jelvény)
+My teacher can see my progress. = progress (haladás)
+The challenge is to explain it in English. = challenge (kihívás)
+I achieved my goal. = achieve (elér)

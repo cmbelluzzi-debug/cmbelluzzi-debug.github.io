@@ -1,0 +1,6 @@
+CAD = CAD (számítógépes tervezés)
+sketch = vázlat
+slicer = szeletelő program
+slice = szeletel
+file format = fájlformátum
+project = projekt

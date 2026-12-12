@@ -1,0 +1,10 @@
+measure = mér
+caliper = tolómérő
+ruler = vonalzó
+millimetre = milliméter
+diameter = átmérő
+width = szélesség
+depth = mélység
+tolerance = tűrés
+accurate = pontos
+average = átlag

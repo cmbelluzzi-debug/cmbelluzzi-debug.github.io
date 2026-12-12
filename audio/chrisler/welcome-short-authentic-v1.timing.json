@@ -1,0 +1,36 @@
+{
+  "schema": "angolon.chrisler-timing.v1",
+  "method": "local word alignment grouped into canonical sentences; review playback in browser",
+  "cues": [
+    {
+      "t0": 0,
+      "t1": 0.6,
+      "text": "Hey there!"
+    },
+    {
+      "t0": 1.42,
+      "t1": 2.76,
+      "text": "Welcome to Angolon."
+    },
+    {
+      "t0": 3.62,
+      "t1": 7.52,
+      "text": "I’m Chrisler, and this is my little companion, Mini."
+    },
+    {
+      "t0": 8.92,
+      "t1": 11.72,
+      "text": "We’re here to help you discover what you can do with English."
+    },
+    {
+      "t0": 12.7,
+      "t1": 13.98,
+      "text": "Not sure where to start?"
+    },
+    {
+      "t0": 14.74,
+      "t1": 15.92,
+      "text": "Let us show you the way."
+    }
+  ]
+}

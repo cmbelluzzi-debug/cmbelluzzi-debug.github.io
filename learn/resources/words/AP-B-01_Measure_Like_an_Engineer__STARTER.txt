@@ -1,0 +1,6 @@
+measure = mér
+caliper = tolómérő
+ruler = vonalzó
+millimetre = milliméter
+diameter = átmérő
+width = szélesség

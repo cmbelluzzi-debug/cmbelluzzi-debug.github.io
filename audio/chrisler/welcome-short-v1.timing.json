@@ -1,0 +1,36 @@
+{
+ "schema": "angolon.chrisler-timing.v1",
+ "method": "Sentence cues estimated from the amplitude envelope (speech onset/offset and pauses) with syllable-count placement; about +/-0.4 s. Replace with word-level timings from Codex when available.",
+ "cues": [
+  {
+   "t0": 0.16,
+   "t1": 0.77,
+   "text": "Hey there!"
+  },
+  {
+   "t0": 0.77,
+   "t1": 2.2,
+   "text": "Welcome to Angolon."
+  },
+  {
+   "t0": 2.2,
+   "t1": 5.49,
+   "text": "I’m Chrisler, and this is my little companion, Mini."
+  },
+  {
+   "t0": 5.49,
+   "t1": 8.57,
+   "text": "We’re here to help you discover what you can do with English."
+  },
+  {
+   "t0": 8.57,
+   "t1": 9.95,
+   "text": "Not sure where to start?"
+  },
+  {
+   "t0": 9.95,
+   "t1": 11.16,
+   "text": "Let us show you the way."
+  }
+ ]
+}

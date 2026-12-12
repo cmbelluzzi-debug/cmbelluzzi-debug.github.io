@@ -1,0 +1,8 @@
+layer height = rétegvastagság
+infill = kitöltés
+wall = fal (külső héj)
+overhang = túlnyúlás
+orientation = tájolás
+strength = szilárdság
+trade-off = kompromisszum
+draft = vázlat(nyomat), próba

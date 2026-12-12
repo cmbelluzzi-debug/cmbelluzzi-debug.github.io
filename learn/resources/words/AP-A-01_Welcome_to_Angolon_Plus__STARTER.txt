@@ -1,0 +1,6 @@
+pathway = tanulási útvonal
+goal = cél
+skill = készség
+level = szint
+badge = jelvény
+progress = haladás

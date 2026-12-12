@@ -1,0 +1,6 @@
+hazard = veszélyforrás
+nozzle = fúvóka
+fumes = gőzök, füst
+ventilation = szellőzés
+enclosure = burkolat, zárt ház
+supervise = felügyel

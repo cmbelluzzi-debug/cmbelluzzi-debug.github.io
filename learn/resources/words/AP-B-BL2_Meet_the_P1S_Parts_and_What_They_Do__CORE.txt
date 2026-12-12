@@ -1,0 +1,9 @@
+filament = filament (nyomtatószál)
+spool = tekercs, orsó
+extruder = extruder, adagoló
+hot end = hotend, olvasztófej
+tool head = nyomtatófej
+build plate = nyomtatótálca
+layer = réteg
+camera = kamera
+cooling fan = hűtőventilátor

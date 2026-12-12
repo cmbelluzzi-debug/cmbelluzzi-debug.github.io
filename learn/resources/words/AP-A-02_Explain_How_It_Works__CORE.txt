@@ -1,0 +1,8 @@
+instruction = utasítás
+first = először
+then = aztán
+finally = végül
+explain = elmagyaráz
+mechanism = szerkezet, mechanizmus
+function = funkció, rendeltetés
+is used for = arra használják, hogy

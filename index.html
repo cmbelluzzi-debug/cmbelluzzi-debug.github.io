@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="hu" data-root="./" data-page="home" data-title-key="home3.title">
+<head><meta name="robots" content="noindex,nofollow"><script src="/demo/shim.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AngolOn</title>
+<meta name="theme-color" content="#F6EFDF">
+<link rel="icon" href="./shared/img/portal.webp">
+<link rel="stylesheet" href="./shared/css/angolon.css">
+<link rel="stylesheet" href="shared/css/identity.css?v=7">
+<link rel="stylesheet" href="shared/css/platform.css">
+<link rel="stylesheet" href="shared/css/home-v2.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="shared/icons/apple-touch-icon.png">
+</head>
+<body class="hv2">
+<main id="main">
+<section class="hv-hero" id="top" data-no-back>
+  <div class="hv-land" aria-hidden="true"></div>
+  <a class="hv-logo" data-href="" aria-label="AngolOn"><img src="shared/media/angolon-logo-original.webp" alt="AngolOn: Get your Angol On!" width="842" height="380" fetchpriority="high"></a>
+  <button type="button" class="hv-char hv-chris" id="hv-chris" aria-label="Chrisler: listen to his welcome"><img src="shared/media/chrisler-original.webp" alt="Chrisler, your teacher, holding a glowing torch" width="760" height="1140" fetchpriority="high"></button>
+  <div class="hv-center">
+    <h1><span class="hv-h1" data-i18n="home3.h1a"></span><span class="hv-h1b" data-i18n="home3.h1b"></span></h1>
+    <button type="button" class="hv-cta" id="hv-guide" aria-expanded="false" aria-controls="hv-choice"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span data-i18n="hv.cta"></span></button>
+    <div class="hv-choice" id="hv-choice" hidden role="group" aria-label="Choose a guide">
+      <button type="button" class="hv-opt" id="hv-listen"><b data-i18n="hv.listen"></b><small data-i18n="hv.listen.d"></small></button>
+      <button type="button" class="hv-opt" id="hv-chat"><b data-i18n="hv.chat"></b><small data-i18n="hv.chat.d"></small></button>
+    </div>
+    <p class="hv-note"><span aria-hidden="true">🐾</span> <a href="#" id="hv-notsure" data-i18n="st.cta.home"></a></p>
+  </div>
+  <button type="button" class="hv-char hv-mini" id="hv-mini" aria-label="Mini: chat with Mini"><img src="shared/media/mini-original.webp" alt="Mini, the cat who guides you and helps you practise" width="620" height="657" fetchpriority="high"></button>
+  <a class="hv-chev" href="#paths" aria-label="Scroll to the main choices"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l7 6 7-6M5 13l7 6 7-6"/></svg></a>
+</section>
+<section class="hv-paths" id="paths"><div class="hv-wrap">
+  <h2 class="hv-h2" data-i18n="hv.paths"></h2>
+  <div class="hv-grid">
+    <article class="hv-card"><span class="hv-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5V19c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5z"/><path d="M12 6v13.5"/></svg></span><h3 data-i18n="hv.learn.t"></h3><p data-i18n="hv.learn.d"></p><a class="hv-btn" data-href="learn/" data-i18n="hv.learn.b"></a></article>
+    <article class="hv-card"><span class="hv-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="10" rx="5"/><path d="M8 11v4M6 13h4"/><circle cx="15.5" cy="12" r=".8"/><circle cx="17.8" cy="14" r=".8"/></svg></span><h3 data-i18n="hv.games.t"></h3><p data-i18n="hv.games.d"></p><a class="hv-btn" data-href="play/" data-i18n="hv.games.b"></a></article>
+    <article class="hv-card"><span class="hv-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V6a2 2 0 0 1 2-2h12v13H7a2 2 0 0 0-2 2z"/><path d="M9 8h6M9 11h4"/></svg></span><h3 data-i18n="hv.words.t"></h3><p data-i18n="hv.words.d"></p><a class="hv-btn" data-href="words/" data-i18n="hv.words.b"></a></article>
+    <article class="hv-card"><span class="hv-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></span><h3 data-i18n="hv.tests.t"></h3><p data-i18n="hv.tests.d"></p><a class="hv-btn" data-href="test/" data-i18n="hv.tests.b"></a></article>
+    <article class="hv-card"><span class="hv-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/><circle cx="12" cy="12" r="9"/></svg></span><h3 data-i18n="hv.plus.t"></h3><p data-i18n="hv.plus.d"></p><a class="hv-btn" data-href="plus/" data-i18n="hv.plus.b"></a></article>
+    <article class="hv-card"><span class="hv-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16"/><path d="M6 16l4-5 3 3 5-7"/></svg></span><h3 data-i18n="hv.progress.t"></h3><p data-i18n="hv.progress.d"></p><a class="hv-btn" data-href="progress/" data-i18n="hv.progress.b"></a></article>
+  </div>
+  <div class="hv-two">
+    <div class="hv-panel" id="pl-continue"><h3 data-i18n="cont.t"></h3><p id="pl-cont-d"></p><a class="hv-btn sm" id="pl-cont-go" hidden data-i18n="cont.go"></a></div>
+    <div class="hv-panel" id="pl-daily"><h3 data-i18n="daily.t"></h3><p id="pl-daily-d"></p><p class="hv-cap" data-i18n="daily.d"></p><a class="hv-btn sm" id="pl-daily-go" data-i18n="daily.go"></a> <button type="button" class="hv-ghost" id="pl-daily-done"></button></div>
+  </div>
+</div></section>
+<section class="hv-teach" data-mode-only="chrisler"><div class="hv-wrap">
+  <h2 class="hv-h2" data-i18n="tool.h"></h2><p class="hv-lead" data-i18n="tool.d"></p>
+  <div class="hv-tools">
+    <a class="hv-tool hv-tool-main" data-href="classroom/"><b data-i18n="tool.class"></b><span data-i18n="tool.class.d"></span></a>
+    <a class="hv-tool" data-href="test/assessment/teacher/"><b data-i18n="tool.pic"></b><span data-i18n="tool.pic.d"></span></a>
+    <a class="hv-tool" data-href="methodology/"><b data-i18n="tool.meth"></b><span data-i18n="tool.meth.d"></span></a>
+    <a class="hv-tool" data-href="learn/textbook/index.html#/fixit"><b data-i18n="tool.mist"></b><span data-i18n="tool.mist.d"></span></a>
+    <a class="hv-tool" data-href="words/"><b data-i18n="tool.words"></b><span data-i18n="tool.words.d"></span></a>
+    <a class="hv-tool" data-href="play/"><b data-i18n="tool.games"></b><span data-i18n="tool.games.d"></span></a>
+    <button type="button" class="hv-tool" data-chrisler-open="welcome-short"><b data-i18n="tool.voice"></b><span data-i18n="tool.voice.d"></span></button>
+  </div>
+</div></section>
+</main>
+<script src="./config/site.config.js"></script>
+<script src="./i18n/i18n.bundle.js"></script>
+<script src="./data/site-index.js"></script>
+<script src="./shared/js/angolon.js"></script>
+<script src="./shared/js/titan-kb.js"></script>
+<script src="./shared/js/titan.js"></script>
+<script src="./shared/js/mini-teach.js"></script>
+<script src="./shared/js/chrisler-voice.js"></script>
+<script>
+(function(){ const A = window.Angolon, $ = id => document.getElementById(id), T = k => A.t(k);
+  const guide = $('hv-guide'), choice = $('hv-choice');
+  guide.onclick = () => { const o = choice.hidden; choice.hidden = !o; guide.setAttribute('aria-expanded', String(o)); if (o) $('hv-listen').focus({preventScroll:true}); };
+  const listen = () => A.chrisler && A.chrisler.open(), chat = () => A.titan && A.titan.open();
+  $('hv-listen').onclick = listen; $('hv-chris').onclick = listen; $('hv-chat').onclick = chat; $('hv-mini').onclick = chat;
+  $('hv-notsure').onclick = e => { e.preventDefault(); chat(); setTimeout(() => A.titan.ask(T('mini.q.start')), 150); };
+  /* Mini's floating button would duplicate the cat in the hero: hide it while the hero is on screen. */
+  if ('IntersectionObserver' in window) new IntersectionObserver(es => document.body.classList.toggle('hero-in', es[0].intersectionRatio > .35), {threshold:[0,.35,.7]}).observe($('top'));
+  document.querySelectorAll('a[href="#paths"]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); $('paths').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'start'}); }));
+  function panels(){
+    let last = null; try { last = JSON.parse(localStorage.getItem('angolon.last') || 'null'); } catch(e){}
+    if (last && last.rel) { $('pl-cont-d').textContent = last.title || last.rel; const g = $('pl-cont-go'); g.href = A.href(last.rel); g.hidden = false; } else { $('pl-cont-d').textContent = T('cont.none'); $('pl-cont-go').hidden = true; }
+    const acts = [['daily.a.fix','learn/textbook/index.html#/fixit'],['daily.a.words','words/'],['daily.a.sound','learn/textbook/index.html#/sound'],['daily.a.lab','learn/textbook/index.html#/lab'],['daily.a.game','play/'],['daily.a.plus','plus/']];
+    const day = Math.floor(Date.now() / 86400000), a = acts[day % acts.length], key = new Date().toISOString().slice(0, 10); $('pl-daily-d').textContent = T(a[0]); $('pl-daily-go').href = A.href(a[1]);
+    let done = false; try { done = localStorage.getItem('angolon.daily') === key; } catch(e){}
+    const b = $('pl-daily-done'); const paint = () => { b.textContent = done ? '✓ ' + (A.lang() === 'en' ? 'Done today' : 'Ma kész') : (A.lang() === 'en' ? 'Mark as done' : 'Kész'); b.setAttribute('aria-pressed', String(done)); };
+    b.onclick = () => { done = !done; try { done ? localStorage.setItem('angolon.daily', key) : localStorage.removeItem('angolon.daily'); } catch(e){} paint(); }; paint();
+  }
+  panels(); window.addEventListener('angolon:lang', panels);
+})();
+</script>
+<script src="/demo/ribbon.js"></script></body>
+</html>
