@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="hu" data-root="../" data-page="play" data-title-key="play.t">
+<head><meta name="robots" content="noindex,nofollow"><script src="/demo/shim.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AngolOn</title>
+<meta name="theme-color" content="#F6EFDF">
+<link rel="icon" href="../shared/img/portal.webp">
+<link rel="stylesheet" href="../shared/css/angolon.css">
+<link rel="stylesheet" href="../shared/css/identity.css?v=7">
+<link rel="stylesheet" href="../shared/css/platform.css">
+<style>
+.pl-grid{display:grid;grid-auto-rows:1fr;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:12px}
+.pl-card{display:grid;grid-template-rows:160px auto 1fr;gap:8px;justify-items:center;text-align:center;align-content:start;background:#fff;border:1.5px solid #E3CFA0;border-radius:18px;padding:14px 14px 16px;text-decoration:none;color:var(--ag-teal);transition:transform .15s,box-shadow .15s}
+.pl-card:hover,.pl-card:focus-visible{transform:translateY(-2px);box-shadow:0 8px 22px rgba(60,80,70,.16);outline:none;border-color:#c9a24a}
+.pl-card:focus-visible{outline:3px solid #2f8f8a;outline-offset:2px}
+.pl-vis svg{width:96px;height:96px}.pl-vis{width:100%;height:160px;border-radius:12px;display:grid;place-items:center;overflow:hidden}
+.pl-card.t1 .pl-vis{background:#dff1ee}.pl-card.t2 .pl-vis{background:#e9e3f8}.pl-card.t3 .pl-vis{background:#efe6d2}.pl-card.t4 .pl-vis{background:#fbf0d4}
+.pl-card.book .pl-vis img{height:148px;width:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 3px 6px rgba(0,0,0,.28))}
+.pl-card b{font-size:1.05rem;line-height:1.25;min-height:2.5em;display:flex;align-items:flex-start;justify-content:center}
+.pl-d{font-size:.92rem;line-height:1.45;color:#4a5a55;font-weight:400}
+@media(max-width:900px){.pl-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.pl-grid{grid-template-columns:1fr}.pl-card{grid-template-rows:130px auto 1fr}.pl-vis{height:130px}.pl-card.book .pl-vis img{height:118px}.pl-card b{min-height:0}}
+.fx-art.official{aspect-ratio:auto;height:360px;background:#101a2e;padding:0}.fx-art.official img{display:block;width:100%;height:100%;object-fit:contain}.fx-art.official.wide{height:auto;aspect-ratio:16/9}@media(max-width:600px){.fx-art.official{height:380px}.fx-art.official.wide{height:auto;aspect-ratio:16/9}}
+</style>
+</head>
+<body>
+<main id="main">
+<section class="page-banner"><div class="wrap"><div data-back-slot><span class="eyebrow" data-i18n="pillar.play"></span><h1 data-i18n="play.t"></h1><p class="lead" data-i18n="play.lead"></p></div><div><img src="../shared/media/light-of-novara-scene.webp" alt="" loading="eager"></div></div></section>
+<section class="section"><div class="wrap">
+  <h2 data-i18n="play.feat"></h2>
+  <div class="fx-grid">
+    <article class="fx-card"><div class="fx-art official wide"><img src="../shared/media/official/light-of-novara-landscape.webp" alt="The Light of Novara, official landscape artwork" width="1536" height="864" loading="lazy"></div><div class="fx-body"><span class="fx-tag" data-i18n="tag.ext"></span><h3>The Light of Novara</h3><p data-i18n="play.light.d"></p><a class="pl-btn" data-ext="lightOfNovara" data-i18n="play.launch"></a></div></article>
+    <article class="fx-card"><div class="fx-art official wide"><img src="../shared/media/official/titan-awakens-official.webp" alt="TITAN Awakens, official artwork" width="1536" height="864" loading="lazy"></div><div class="fx-body"><span class="fx-tag" data-i18n="tag.ext"></span><h3>TITAN Awakens</h3><p data-i18n="play.titan.d"></p><a class="pl-btn" data-ext="titanAwakensLatest" data-i18n="play.launch"></a><p class="caption"><a data-ext="titanAwakensPrevious">Build 007S</a></p></div></article>
+  </div>
+</div></section>
+<section class="section soft"><div class="wrap">
+  <h2 data-i18n="play.more"></h2>
+  <div class="pl-grid">
+    <a class="pl-card t1" data-href="worlds/"><span class="pl-vis"><svg viewBox="0 0 96 96" width="76" height="76" aria-hidden="true"><path d="M26 34h44c9 0 15 8 17 20l2 13c1 7-3 11-9 11-5 0-8-3-11-8l-4-6H31l-4 6c-3 5-6 8-11 8-6 0-10-4-9-11l2-13c2-12 8-20 17-20z" fill="#2f8f8a" stroke="#1d6e6a" stroke-width="3" stroke-linejoin="round"/><path d="M33 44v14M26 51h14" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="62" cy="46" r="4.2" fill="#fff"/><circle cx="71" cy="54" r="4.2" fill="#f4d27a"/><circle cx="62" cy="62" r="0" fill="#fff"/></svg></span><b data-i18n="pl.play.games"></b><span class="pl-d" data-i18n="worlds2.games.d"></span></a>
+    <a class="pl-card t2" data-ext="adventurePortal"><span class="pl-vis"><svg viewBox="0 0 96 96" width="76" height="76" aria-hidden="true"><defs><radialGradient id="pg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".45" stop-color="#9fe8ff" stop-opacity=".9"/><stop offset="1" stop-color="#7a5cd6" stop-opacity="0"/></radialGradient><radialGradient id="pc" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#e6fbff"/><stop offset=".6" stop-color="#6fd0e8"/><stop offset="1" stop-color="#6b4fc9"/></radialGradient></defs><ellipse cx="48" cy="50" rx="40" ry="44" fill="url(#pg)" opacity=".55"/><ellipse cx="48" cy="50" rx="26" ry="36" fill="none" stroke="#7a5cd6" stroke-width="6"/><ellipse cx="48" cy="50" rx="20" ry="30" fill="url(#pc)"/><ellipse cx="48" cy="50" rx="26" ry="36" fill="none" stroke="#f4d27a" stroke-width="2" stroke-dasharray="4 5"/><path d="M12 20l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM82 70l1.6 4 4 1.6-4 1.6-1.6 4-1.6-4-4-1.6 4-1.6z" fill="#f4d27a"/></svg></span><b data-i18n="pl.play.adv"></b><span class="pl-d" data-i18n="home3.adv.d"></span></a>
+    <a class="pl-card t3 book" data-href="novara-prime/index.html"><span class="pl-vis"><img src="../shared/media/novara-book-cover.webp" alt="The Legend of Novara Prime, original book cover" width="900" height="1205" loading="lazy"></span><b data-i18n="play.book.t"></b><span class="pl-d" data-i18n="play.book.d"></span></a>
+    <a class="pl-card t4" data-href="lab/"><span class="pl-vis"><svg viewBox="0 0 96 96" width="76" height="76" aria-hidden="true"><g fill="none" stroke="#1d6e6a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 84h52"/><path d="M30 84c0-12 8-20 20-20 12 0 20 8 20 20" stroke="#2f8f8a"/><path d="M52 62c10-4 14-14 12-24"/></g><rect x="30" y="12" width="14" height="38" rx="4" transform="rotate(-24 37 31)" fill="#2f8f8a" stroke="#1d6e6a" stroke-width="3"/><rect x="31" y="46" width="14" height="10" rx="2" transform="rotate(-24 38 51)" fill="#f4d27a" stroke="#1d6e6a" stroke-width="3"/><rect x="21" y="68" width="30" height="5" rx="2" fill="#1d6e6a"/><circle cx="62" cy="38" r="3" fill="#f4d27a"/></svg></span><b data-i18n="play.lab.t"></b><span class="pl-d" data-i18n="play.lab.d"></span></a>
+  </div>
+</div></section>
+</main>
+<script src="../config/site.config.js"></script>
+<script src="../i18n/i18n.bundle.js"></script>
+<script src="../data/site-index.js"></script>
+<script src="../shared/js/angolon.js"></script>
+<script src="../shared/js/titan-kb.js"></script>
+<script src="../shared/js/titan.js"></script>
+<script src="../shared/js/mini-teach.js"></script>
+<script src="/demo/ribbon.js"></script></body>
+</html>

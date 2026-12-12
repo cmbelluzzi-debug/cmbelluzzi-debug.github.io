@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="hu" data-root="../" data-page="prime-kids" data-title-key="pk.title">
+<head><meta name="robots" content="noindex,nofollow"><script src="/demo/shim.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AngolOn</title>
+<meta name="theme-color" content="#F6EFDF">
+<link rel="icon" href="../shared/img/portal.webp">
+<link rel="stylesheet" href="../shared/css/angolon.css">
+<link rel="stylesheet" href="../shared/css/identity.css?v=7">
+</head>
+<body>
+<main id="main">
+<section class="page-banner"><div class="wrap"><div data-back-slot><span class="eyebrow" data-i18n="pk.k"></span><h1 data-i18n="pk.title"></h1><p class="lead" data-i18n="pk.lead"></p>
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-red" data-ext="primeKidsSite" data-i18n="pk.site"></a></div></div>
+  <figure style="margin:0"><img src="../shared/media/bake-sale-goods.webp" alt="" style="aspect-ratio:4/3"><figcaption class="caption"><span class="tag photo" data-i18n="tag.photo"></span> <span data-i18n="pk.photo.cap"></span></figcaption></figure></div></section>
+<div class="wrap" style="margin-top:22px"><p class="note info" data-i18n="pk.distinct"></p></div>
+<section class="section" style="padding-top:4px"><div class="wrap">
+  <h2 data-i18n="pk.corner"></h2><p class="muted" data-i18n="pk.corner.d"></p>
+  <div class="g3">
+    <a class="card" data-href="learn/"><span class="ico">📚</span><h3 data-i18n="door.learn.t"></h3><p data-i18n="pk.lessons.d"></p></a>
+    <a class="card" data-href="words/"><span class="ico">🔤</span><h3>Angolon Words</h3><p data-i18n="pk.words.d"></p></a>
+    <a class="card" data-href="make/"><span class="ico">🛠️</span><h3>Build Lab</h3><p data-i18n="pk.build.d"></p></a>
+    <a class="card" data-ext="adventurePortal"><span class="ico">🌅</span><h3 data-i18n="adv.mc"></h3><p data-i18n="pk.mc.d"></p></a>
+    <a class="card" data-href="worlds/"><span class="ico">🗺️</span><h3 data-i18n="door.worlds.t"></h3><p data-i18n="pk.worlds.d"></p></a>
+    <button class="card" data-titan-open style="text-align:left;cursor:pointer"><img src="../shared/img/mini-mascot-s.png" alt="" style="width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 30%;background:#F2E1B8;border:2px solid var(--gold)"><h3>ASK MINI</h3><p data-i18n="pk.titan.d"></p></button>
+  </div>
+  <h2 id="badges" style="margin-top:28px" data-i18n="pk.points"></h2>
+  <p data-i18n="pk.points.d"></p>
+  <div id="badge-grid" class="grid"></div>
+  <h3 style="margin-top:18px" data-i18n="pk.fair"></h3>
+  <ul><li data-i18n="pk.fair.1"></li><li data-i18n="pk.fair.2"></li><li data-i18n="pk.fair.3"></li><li data-i18n="pk.fair.4"></li></ul>
+  <h2 style="margin-top:28px" data-i18n="pk.fund"></h2>
+  <div class="card feature" style="grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)"><img src="../shared/media/chrisler-prime.webp" alt="" style="object-position:50% 20%"><div class="body"><span class="tag ai" data-i18n="tag.aiart"></span><p style="font-size:2.2rem;margin:0;font-weight:900;color:var(--forest-d)" data-fund="amount"></p><p data-i18n="pk.fund.d"></p><p class="caption" data-fund="status"></p>
+  <a class="btn btn-teal" data-href="make/#fundraiser" data-i18n="pk.fund.learn" style="align-self:flex-start"></a></div></div>
+  <h2 style="margin-top:28px" data-i18n="pk.contact"></h2>
+  <p data-i18n="pk.contact.d"></p>
+  <p data-contact-row>✉️ <a data-contact="email"></a> &nbsp; ☎️ <a data-contact="phone"></a></p>
+</div></section>
+</main>
+<script src="../config/site.config.js"></script>
+<script src="../i18n/i18n.bundle.js"></script>
+<script src="../data/site-index.js"></script>
+<script src="../shared/js/angolon.js"></script>
+<script src="../shared/js/titan-kb.js"></script>
+<script src="../shared/js/titan.js"></script>
+<script src="../shared/js/mini-teach.js"></script>
+<script>
+window.addEventListener('angolon:ready', () => { const c = Angolon.config.contact || {};
+  document.querySelectorAll('[data-contact]').forEach(el => { const v = c[el.dataset.contact];
+    if (!v) { el.closest('[data-contact-row]') && (el.closest('[data-contact-row]').hidden = true); return; }
+    el.textContent = v; if (el.tagName === 'A') el.href = (el.dataset.contact.includes('mail') ? 'mailto:' : 'tel:') + v.replace(/\s/g,''); });
+  const cf = Angolon.config.camps || {}; const box = document.getElementById('camps');
+  if (box) { const L = Angolon.lang(); const ss = cf.sessions || [];
+    box.innerHTML = ss.length ? '<ul>' + ss.map(s => `<li><b>${Angolon.esc(s.start)} to ${Angolon.esc(s.end)}</b> · ${Angolon.esc(s['place_'+L] || '')}</li>`).join('') + '</ul>' : '<p>' + Angolon.esc(Angolon.t('about.camps.none', {year: cf.year || ''})) + '</p>';
+    box.innerHTML += '<p class="note info">' + Angolon.esc(cf['note_'+L] || '') + '</p>'; }
+  const f = Angolon.config.fundraiser || {}; document.querySelectorAll('[data-fund]').forEach(el => { const L = Angolon.lang();
+    el.textContent = el.dataset.fund === 'amount' ? new Intl.NumberFormat(L==='hu'?'hu-HU':'en-GB').format(f.raisedHUF) + ' Ft' : (f['status_'+L] || ''); });
+});
+window.addEventListener('angolon:lang', () => window.dispatchEvent(new Event('angolon:ready')));
+</script><script>
+window.addEventListener('angolon:ready', () => { const A = Angolon; const g = document.getElementById('badge-grid');
+  g.innerHTML = ANGOLON_INDEX.badges.map(b => `<div class="card" style="align-items:center;text-align:center"><img src="${A.root}learn/textbook/${b.svg}" alt="" style="width:90px"><h3>${A.esc(b.title)}</h3><p style="font-size:.85rem">${A.esc(b.requirement)}</p></div>`).join(''); });
+</script>
+<script src="/demo/ribbon.js"></script></body>
+</html>

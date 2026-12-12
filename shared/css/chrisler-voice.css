@@ -1,0 +1,45 @@
+/* Chrisler's speaking bubble: compact, cream, green accents, near the character. */
+.cv-bubble{position:fixed;z-index:1500;box-sizing:border-box;background:#FFFCF3;color:#0F4A52;border:1.5px solid #D9C79B;border-radius:20px;padding:10px 12px 10px;box-shadow:0 14px 34px rgba(60,45,20,.22);overflow:auto;display:flex;flex-direction:column;gap:6px}
+.cv-bubble[hidden]{display:none}
+.cv-bubble.is-fixed{left:12px;bottom:calc(12px + env(safe-area-inset-bottom));width:min(380px,calc(100vw - 24px));max-height:min(60vh,420px)}
+.cv-bubble.is-side::before,.cv-bubble.is-top::before{content:"";position:absolute;width:16px;height:16px;background:#FFFCF3;border:1.5px solid #D9C79B;border-top:0;border-right:0;transform:rotate(45deg)}
+.cv-bubble.is-side::before{left:-9px;top:46px;border-top:0;border-right:0}
+.cv-bubble.is-top::before{left:var(--tail,40px);bottom:-9px;border:1.5px solid #D9C79B;border-top:0;border-left:0;transform:rotate(45deg)}
+.cv-top{display:flex;align-items:center;gap:8px}.cv-title{flex:1;min-width:0;font-weight:800;font-size:.8rem;letter-spacing:.03em;text-transform:uppercase;color:#175F5B;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cv-x{width:40px;height:40px;margin:-6px -6px -6px 0;border:0;background:none;color:#0F4A52;border-radius:12px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}.cv-x:hover,.cv-btn:hover{background:#E8F1EA}
+.cv-say{font-family:var(--serif,Georgia,serif);font-size:1.08rem;line-height:1.38;min-height:4.3em;max-height:6.6em;overflow:hidden}.cv-prev{color:#8a8a78;font-size:.93rem;display:block;margin-bottom:2px}.cv-now{color:#0F4A52;font-weight:600}
+.cv-prog{height:4px;border-radius:3px;background:#EAE0C8;overflow:hidden}.cv-prog i{display:block;height:100%;width:0;background:#1F7A74;transition:width .2s linear}
+.cv-ctl{display:flex;align-items:center;gap:2px}.cv-btn{width:44px;height:44px;border:0;background:none;color:#175F5B;border-radius:50%;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}.cv-pp{background:#1F7A74;color:#fff}.cv-pp:hover{background:#175F5B}
+.cv-time{margin-left:6px;font-size:.78rem;color:#6a604a;font-variant-numeric:tabular-nums}.cv-txbtn{margin-left:auto;min-height:36px;padding:0 8px;border:0;background:none;color:#175F5B;font:inherit;font-size:.82rem;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.cv-status{margin:0;min-height:0;color:#8a3a2a;font-size:.85rem;font-weight:600}.cv-status:empty{display:none}
+.cv-full{max-height:26vh;overflow:auto;border-top:1px solid #E8DCC0;padding-top:6px;font-size:.92rem;line-height:1.5}.cv-full[hidden]{display:none}.cv-full p{margin:0}
+.cv-follow{display:flex;flex-wrap:wrap;gap:6px}.cv-follow:empty{display:none}
+.cv-chip{min-height:38px;padding:0 12px;border-radius:999px;border:1.5px solid #CBB98F;background:#fff;color:#0F4A52;font:inherit;font-size:.88rem;font-weight:700;cursor:pointer;text-align:left}.cv-chip:hover{border-color:#1F7A74;background:#F2F8F3}.cv-chip.cv-more{border-style:dashed}
+.cv-menu{display:flex;flex-direction:column;gap:4px;border-top:1px solid #E8DCC0;padding-top:6px}.cv-menu[hidden]{display:none}
+.cv-cat{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:42px;padding:0 10px;border-radius:12px;border:0;background:#F6F0E0;color:#0F4A52;font:inherit;font-weight:700;cursor:pointer;text-align:left}.cv-cat:hover{background:#E8F1EA}.cv-cat i{font-style:normal;color:#175F5B;font-size:.85rem}.cv-cat.back{background:none;color:#175F5B;min-height:36px}
+.cv-soon{margin:4px 2px 0;font-size:.82rem;color:#6a604a}
+@media(max-width:900px){.cv-bubble.is-top{max-height:none}.cv-say{font-size:1rem;min-height:4.1em}.cv-chip{min-height:36px;font-size:.84rem;padding:0 10px}}
+.hv-chris.speaking img{filter:drop-shadow(0 0 16px rgba(240,190,90,.55))}
+
+/* Refinement: compact */
+.cv-top{display:block}.cv-say{min-height:3.2em;max-height:5.6em}.cv-time{white-space:nowrap}.cv-txbtn{white-space:nowrap;margin-left:auto}.cv-x{width:40px;height:40px;margin:0}
+.cv-ctl{gap:0}.cv-btn{width:40px;height:40px}.cv-pp{width:44px;height:44px;margin-right:2px}
+.cv-chip{min-height:34px;font-size:.84rem;padding:0 11px}
+body.cv-open .hv-note{visibility:hidden}
+@media(max-width:900px){
+ .cv-top{display:none}
+ .cv-bubble{padding:8px 10px;gap:4px}
+ .cv-say{font-size:.98rem;min-height:2.9em;max-height:4.4em}.cv-prev{font-size:.85rem}
+ .cv-follow{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}.cv-follow::-webkit-scrollbar{display:none}.cv-chip{white-space:nowrap;flex:0 0 auto}
+}
+@media(max-width:900px){.cv-say{min-height:2.7em}.cv-chip{min-height:34px}.cv-pp{width:42px;height:42px}.cv-btn{height:38px}}
+/* seek bar: larger touch target without changing the look */
+.cv-prog{position:relative;cursor:pointer;touch-action:none}.cv-prog::before{content:"";position:absolute;left:0;right:0;top:-10px;bottom:-10px}.cv-prog:focus-visible{outline:2px solid #1F7A74;outline-offset:3px}
+/* inline "Listen to Chrisler" chip */
+.cv-listen{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border:1.5px solid #1F7A74;border-radius:999px;background:#FFFBF0;color:#145A55;font-weight:600;font-size:.95rem;font-family:inherit;cursor:pointer}.cv-listen:hover{background:#EAF4F1}.cv-listen svg{color:#1F7A74}
+
+/* captions: scroll inside the bubble, never the page */
+.cv-say{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}.cv-full{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}.cv-bubble{overscroll-behavior:contain}
+.cv-cue{border-radius:4px;transition:background .15s}.cv-cue.on{background:#FBE9B8;box-shadow:0 0 0 2px #FBE9B8}
+.cv-say,.cv-full{flex:0 0 auto}.cv-full{min-height:min(8.5em,26vh)}
+.cv-bubble.cv-words{overflow:hidden}.cv-bubble.cv-words .cv-say{display:none}.cv-bubble.cv-words .cv-full{flex:1 1 auto;min-height:7em;max-height:none}
